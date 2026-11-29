@@ -1,0 +1,15 @@
+2026-11-29 11:29:30,151 INFO Run started | log=/home/lbw/Learning/DL/8MLP/test.log
+2026-11-29 11:29:30,209 INFO Loading checkpoint | path=/home/lbw/Learning/DL/8MLP/net.pt | device=cuda:0
+2026-11-29 11:29:30,376 INFO Loading MNIST test data
+2026-11-29 11:29:30,384 INFO Evaluating MNIST test set | samples=10000 | batch_size=4 | num_workers=8
+2026-11-29 11:29:36,599 INFO Accuracy for class: 0 is 99.08 %
+2026-11-29 11:29:36,599 INFO Accuracy for class: 1 is 98.68 %
+2026-11-29 11:29:36,600 INFO Accuracy for class: 2 is 98.45 %
+2026-11-29 11:29:36,600 INFO Accuracy for class: 3 is 96.14 %
+2026-11-29 11:29:36,600 INFO Accuracy for class: 4 is 97.66 %
+2026-11-29 11:29:36,600 INFO Accuracy for class: 5 is 97.09 %
+2026-11-29 11:29:36,600 INFO Accuracy for class: 6 is 98.43 %
+2026-11-29 11:29:36,600 INFO Accuracy for class: 7 is 97.28 %
+2026-11-29 11:29:36,600 INFO Accuracy for class: 8 is 97.84 %
+2026-11-29 11:29:36,600 INFO Accuracy for class: 9 is 94.75 %
+2026-11-29 11:29:36,600 INFO Accuracy of the network on the 10000 images: 97.55 %

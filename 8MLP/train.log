@@ -1,0 +1,97 @@
+2026-11-29 11:22:51,130 INFO Run started | log=/home/lbw/Learning/DL/8MLP/train.log
+2026-11-29 11:22:51,208 INFO Loading MNIST training data | device=cuda:0
+2026-11-29 11:22:51,386 INFO Training started | model=Net | widths=[784, 128, 128, 128, 128, 128, 128, 128, 10] | epochs=10 | batch_size=4 | samples=60000 | num_workers=8 | seed=281466527430086901
+2026-11-29 11:22:51,386 INFO Optimizer=SGD | lr=0.001 | momentum=0.9 | weight_decay=0 | loss=CrossEntropyLoss
+2026-11-29 11:22:56,501 INFO Epoch 1/10 | batch 2000/15000 | mean_loss=2.303094
+2026-11-29 11:23:01,042 INFO Epoch 1/10 | batch 4000/15000 | mean_loss=2.302530
+2026-11-29 11:23:05,389 INFO Epoch 1/10 | batch 6000/15000 | mean_loss=2.302130
+2026-11-29 11:23:10,318 INFO Epoch 1/10 | batch 8000/15000 | mean_loss=2.302057
+2026-11-29 11:23:15,019 INFO Epoch 1/10 | batch 10000/15000 | mean_loss=2.301780
+2026-11-29 11:23:21,784 INFO Epoch 1/10 | batch 12000/15000 | mean_loss=2.301344
+2026-11-29 11:23:26,279 INFO Epoch 1/10 | batch 14000/15000 | mean_loss=2.283896
+2026-11-29 11:23:28,597 INFO Epoch 1/10 finished | mean_loss=2.243025
+2026-11-29 11:23:33,079 INFO Epoch 2/10 | batch 2000/15000 | mean_loss=1.149382
+2026-11-29 11:23:37,270 INFO Epoch 2/10 | batch 4000/15000 | mean_loss=0.926583
+2026-11-29 11:23:41,521 INFO Epoch 2/10 | batch 6000/15000 | mean_loss=0.776591
+2026-11-29 11:23:45,819 INFO Epoch 2/10 | batch 8000/15000 | mean_loss=0.676245
+2026-11-29 11:23:50,449 INFO Epoch 2/10 | batch 10000/15000 | mean_loss=0.604491
+2026-11-29 11:23:56,977 INFO Epoch 2/10 | batch 12000/15000 | mean_loss=0.554408
+2026-11-29 11:24:01,589 INFO Epoch 2/10 | batch 14000/15000 | mean_loss=0.514800
+2026-11-29 11:24:03,925 INFO Epoch 2/10 finished | mean_loss=0.496561
+2026-11-29 11:24:08,524 INFO Epoch 3/10 | batch 2000/15000 | mean_loss=0.215311
+2026-11-29 11:24:12,897 INFO Epoch 3/10 | batch 4000/15000 | mean_loss=0.203550
+2026-11-29 11:24:17,372 INFO Epoch 3/10 | batch 6000/15000 | mean_loss=0.201801
+2026-11-29 11:24:22,158 INFO Epoch 3/10 | batch 8000/15000 | mean_loss=0.194716
+2026-11-29 11:24:28,856 INFO Epoch 3/10 | batch 10000/15000 | mean_loss=0.192025
+2026-11-29 11:24:33,485 INFO Epoch 3/10 | batch 12000/15000 | mean_loss=0.188871
+2026-11-29 11:24:38,185 INFO Epoch 3/10 | batch 14000/15000 | mean_loss=0.183800
+2026-11-29 11:24:40,520 INFO Epoch 3/10 finished | mean_loss=0.183733
+2026-11-29 11:24:44,955 INFO Epoch 4/10 | batch 2000/15000 | mean_loss=0.138081
+2026-11-29 11:24:49,463 INFO Epoch 4/10 | batch 4000/15000 | mean_loss=0.134242
+2026-11-29 11:24:54,222 INFO Epoch 4/10 | batch 6000/15000 | mean_loss=0.134820
+2026-11-29 11:24:58,846 INFO Epoch 4/10 | batch 8000/15000 | mean_loss=0.133791
+2026-11-29 11:25:04,621 INFO Epoch 4/10 | batch 10000/15000 | mean_loss=0.129649
+2026-11-29 11:25:08,894 INFO Epoch 4/10 | batch 12000/15000 | mean_loss=0.129834
+2026-11-29 11:25:13,008 INFO Epoch 4/10 | batch 14000/15000 | mean_loss=0.128691
+2026-11-29 11:25:15,228 INFO Epoch 4/10 finished | mean_loss=0.128443
+2026-11-29 11:25:19,748 INFO Epoch 5/10 | batch 2000/15000 | mean_loss=0.089775
+2026-11-29 11:25:24,110 INFO Epoch 5/10 | batch 4000/15000 | mean_loss=0.090667
+2026-11-29 11:25:28,314 INFO Epoch 5/10 | batch 6000/15000 | mean_loss=0.095751
+2026-11-29 11:25:32,526 INFO Epoch 5/10 | batch 8000/15000 | mean_loss=0.092275
+2026-11-29 11:25:38,751 INFO Epoch 5/10 | batch 10000/15000 | mean_loss=0.093375
+2026-11-29 11:25:42,939 INFO Epoch 5/10 | batch 12000/15000 | mean_loss=0.094932
+2026-11-29 11:25:47,432 INFO Epoch 5/10 | batch 14000/15000 | mean_loss=0.095664
+2026-11-29 11:25:49,685 INFO Epoch 5/10 finished | mean_loss=0.095868
+2026-11-29 11:25:53,934 INFO Epoch 6/10 | batch 2000/15000 | mean_loss=0.072938
+2026-11-29 11:25:58,308 INFO Epoch 6/10 | batch 4000/15000 | mean_loss=0.074249
+2026-11-29 11:26:02,760 INFO Epoch 6/10 | batch 6000/15000 | mean_loss=0.074812
+2026-11-29 11:26:07,125 INFO Epoch 6/10 | batch 8000/15000 | mean_loss=0.076239
+2026-11-29 11:26:13,066 INFO Epoch 6/10 | batch 10000/15000 | mean_loss=0.077948
+2026-11-29 11:26:18,000 INFO Epoch 6/10 | batch 12000/15000 | mean_loss=0.078110
+2026-11-29 11:26:22,784 INFO Epoch 6/10 | batch 14000/15000 | mean_loss=0.078664
+2026-11-29 11:26:24,952 INFO Epoch 6/10 finished | mean_loss=0.078346
+2026-11-29 11:26:29,192 INFO Epoch 7/10 | batch 2000/15000 | mean_loss=0.054760
+2026-11-29 11:26:33,467 INFO Epoch 7/10 | batch 4000/15000 | mean_loss=0.056584
+2026-11-29 11:26:37,808 INFO Epoch 7/10 | batch 6000/15000 | mean_loss=0.060318
+2026-11-29 11:26:43,864 INFO Epoch 7/10 | batch 8000/15000 | mean_loss=0.060573
+2026-11-29 11:26:48,195 INFO Epoch 7/10 | batch 10000/15000 | mean_loss=0.064371
+2026-11-29 11:26:52,354 INFO Epoch 7/10 | batch 12000/15000 | mean_loss=0.064169
+2026-11-29 11:26:56,601 INFO Epoch 7/10 | batch 14000/15000 | mean_loss=0.065706
+2026-11-29 11:26:58,808 INFO Epoch 7/10 finished | mean_loss=0.065591
+2026-11-29 11:27:03,332 INFO Epoch 8/10 | batch 2000/15000 | mean_loss=0.052050
+2026-11-29 11:27:07,559 INFO Epoch 8/10 | batch 4000/15000 | mean_loss=0.051195
+2026-11-29 11:27:11,742 INFO Epoch 8/10 | batch 6000/15000 | mean_loss=0.048062
+2026-11-29 11:27:17,760 INFO Epoch 8/10 | batch 8000/15000 | mean_loss=0.049382
+2026-11-29 11:27:22,266 INFO Epoch 8/10 | batch 10000/15000 | mean_loss=0.051310
+2026-11-29 11:27:26,777 INFO Epoch 8/10 | batch 12000/15000 | mean_loss=0.052118
+2026-11-29 11:27:31,171 INFO Epoch 8/10 | batch 14000/15000 | mean_loss=0.053005
+2026-11-29 11:27:33,282 INFO Epoch 8/10 finished | mean_loss=0.053927
+2026-11-29 11:27:38,330 INFO Epoch 9/10 | batch 2000/15000 | mean_loss=0.043248
+2026-11-29 11:27:43,223 INFO Epoch 9/10 | batch 4000/15000 | mean_loss=0.045723
+2026-11-29 11:27:47,766 INFO Epoch 9/10 | batch 6000/15000 | mean_loss=0.047089
+2026-11-29 11:27:53,958 INFO Epoch 9/10 | batch 8000/15000 | mean_loss=0.049748
+2026-11-29 11:27:58,572 INFO Epoch 9/10 | batch 10000/15000 | mean_loss=0.049739
+2026-11-29 11:28:03,118 INFO Epoch 9/10 | batch 12000/15000 | mean_loss=0.049585
+2026-11-29 11:28:07,763 INFO Epoch 9/10 | batch 14000/15000 | mean_loss=0.049169
+2026-11-29 11:28:09,958 INFO Epoch 9/10 finished | mean_loss=0.049489
+2026-11-29 11:28:14,252 INFO Epoch 10/10 | batch 2000/15000 | mean_loss=0.040584
+2026-11-29 11:28:18,417 INFO Epoch 10/10 | batch 4000/15000 | mean_loss=0.039530
+2026-11-29 11:28:23,067 INFO Epoch 10/10 | batch 6000/15000 | mean_loss=0.039440
+2026-11-29 11:28:29,240 INFO Epoch 10/10 | batch 8000/15000 | mean_loss=0.039071
+2026-11-29 11:28:33,624 INFO Epoch 10/10 | batch 10000/15000 | mean_loss=0.038716
+2026-11-29 11:28:37,961 INFO Epoch 10/10 | batch 12000/15000 | mean_loss=0.040951
+2026-11-29 11:28:42,480 INFO Epoch 10/10 | batch 14000/15000 | mean_loss=0.041991
+2026-11-29 11:28:44,688 INFO Epoch 10/10 finished | mean_loss=0.042438
+2026-11-29 11:28:44,692 INFO Training finished | saved checkpoint=/home/lbw/Learning/DL/8MLP/net.pt
+2026-11-29 11:28:44,692 INFO Evaluating the training set
+2026-11-29 11:29:12,792 INFO Accuracy for class: 0 is 99.29 %
+2026-11-29 11:29:12,792 INFO Accuracy for class: 1 is 99.54 %
+2026-11-29 11:29:12,792 INFO Accuracy for class: 2 is 99.61 %
+2026-11-29 11:29:12,792 INFO Accuracy for class: 3 is 97.15 %
+2026-11-29 11:29:12,792 INFO Accuracy for class: 4 is 99.45 %
+2026-11-29 11:29:12,792 INFO Accuracy for class: 5 is 98.82 %
+2026-11-29 11:29:12,792 INFO Accuracy for class: 6 is 99.71 %
+2026-11-29 11:29:12,792 INFO Accuracy for class: 7 is 99.46 %
+2026-11-29 11:29:12,792 INFO Accuracy for class: 8 is 99.13 %
+2026-11-29 11:29:12,792 INFO Accuracy for class: 9 is 97.75 %
+2026-11-29 11:29:12,792 INFO Accuracy of the network on the 60000 images: 99.00 %
