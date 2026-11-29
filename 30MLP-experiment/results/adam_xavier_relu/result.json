@@ -1,0 +1,46 @@
+{
+  "settings": {
+    "name": "adam_xavier_relu",
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "initialization": "xavier_uniform",
+    "activation": "relu",
+    "momentum": null,
+    "epochs": 10,
+    "seed": 42,
+    "batch_size": 128,
+    "num_workers": 4
+  },
+  "optimizer_settings": {
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0,
+    "amsgrad": false,
+    "maximize": false,
+    "foreach": null,
+    "capturable": false,
+    "differentiable": false,
+    "fused": null,
+    "decoupled_weight_decay": false
+  },
+  "epoch_losses": [
+    0.257853759765625,
+    0.10140555013020833,
+    0.06860672200520833,
+    0.0520382568359375,
+    0.04125164794921875,
+    0.03279691162109375,
+    0.02942776896158854,
+    0.022377435302734373,
+    0.019928546142578125,
+    0.019919730631510417
+  ],
+  "train_samples": 60000,
+  "train_accuracy": 0.9952166666666666,
+  "test_samples": 10000,
+  "test_accuracy": 0.9806
+}

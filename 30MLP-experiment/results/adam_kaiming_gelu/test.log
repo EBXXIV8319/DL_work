@@ -1,0 +1,15 @@
+2026-11-29 15:22:00,342 INFO Run started | settings={'name': 'adam_kaiming_gelu', 'optimizer': 'Adam', 'learning_rate': 0.001, 'initialization': 'kaiming_uniform', 'activation': 'gelu', 'momentum': None, 'epochs': 10, 'seed': 42, 'batch_size': 128, 'num_workers': 4} | device=cuda:0
+2026-11-29 15:22:00,342 INFO Loading checkpoint | path=/home/lbw/Learning/DL/30MLP-experiment/results/adam_kaiming_gelu/net.pt
+2026-11-29 15:22:00,356 INFO Evaluating MNIST test set | root=/home/lbw/Learning/DL/8MLP/data | samples=10000 | batch_size=128 | num_workers=4
+2026-11-29 15:22:00,663 INFO Accuracy for class 0: 99.18%
+2026-11-29 15:22:00,663 INFO Accuracy for class 1: 99.03%
+2026-11-29 15:22:00,664 INFO Accuracy for class 2: 98.64%
+2026-11-29 15:22:00,664 INFO Accuracy for class 3: 98.42%
+2026-11-29 15:22:00,664 INFO Accuracy for class 4: 97.15%
+2026-11-29 15:22:00,664 INFO Accuracy for class 5: 97.53%
+2026-11-29 15:22:00,664 INFO Accuracy for class 6: 98.33%
+2026-11-29 15:22:00,664 INFO Accuracy for class 7: 97.76%
+2026-11-29 15:22:00,664 INFO Accuracy for class 8: 97.95%
+2026-11-29 15:22:00,664 INFO Accuracy for class 9: 97.52%
+2026-11-29 15:22:00,664 INFO Accuracy of the network on the 10000 images: 98.17%
+2026-11-29 15:22:00,664 INFO Test finished | saved result=/home/lbw/Learning/DL/30MLP-experiment/results/adam_kaiming_gelu/result.json

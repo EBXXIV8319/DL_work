@@ -1,0 +1,46 @@
+{
+  "settings": {
+    "name": "adam_kaiming_gelu",
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "initialization": "kaiming_uniform",
+    "activation": "gelu",
+    "momentum": null,
+    "epochs": 10,
+    "seed": 42,
+    "batch_size": 128,
+    "num_workers": 4
+  },
+  "optimizer_settings": {
+    "lr": 0.001,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0,
+    "amsgrad": false,
+    "maximize": false,
+    "foreach": null,
+    "capturable": false,
+    "differentiable": false,
+    "fused": null,
+    "decoupled_weight_decay": false
+  },
+  "epoch_losses": [
+    0.26005836588541664,
+    0.09898131510416666,
+    0.0659562744140625,
+    0.049740974934895835,
+    0.037109562174479166,
+    0.030541973876953125,
+    0.02347555948893229,
+    0.020965439860026042,
+    0.015955572509765623,
+    0.016942303466796874
+  ],
+  "train_samples": 60000,
+  "train_accuracy": 0.9969166666666667,
+  "test_samples": 10000,
+  "test_accuracy": 0.9817
+}

@@ -1,0 +1,15 @@
+2026-11-29 15:22:00,028 INFO Run started | settings={'name': 'adam_xavier_relu', 'optimizer': 'Adam', 'learning_rate': 0.001, 'initialization': 'xavier_uniform', 'activation': 'relu', 'momentum': None, 'epochs': 10, 'seed': 42, 'batch_size': 128, 'num_workers': 4} | device=cuda:0
+2026-11-29 15:22:00,028 INFO Loading checkpoint | path=/home/lbw/Learning/DL/30MLP-experiment/results/adam_xavier_relu/net.pt
+2026-11-29 15:22:00,044 INFO Evaluating MNIST test set | root=/home/lbw/Learning/DL/8MLP/data | samples=10000 | batch_size=128 | num_workers=4
+2026-11-29 15:22:00,341 INFO Accuracy for class 0: 99.29%
+2026-11-29 15:22:00,341 INFO Accuracy for class 1: 99.12%
+2026-11-29 15:22:00,341 INFO Accuracy for class 2: 98.16%
+2026-11-29 15:22:00,341 INFO Accuracy for class 3: 97.33%
+2026-11-29 15:22:00,341 INFO Accuracy for class 4: 97.25%
+2026-11-29 15:22:00,341 INFO Accuracy for class 5: 98.09%
+2026-11-29 15:22:00,341 INFO Accuracy for class 6: 98.23%
+2026-11-29 15:22:00,341 INFO Accuracy for class 7: 98.05%
+2026-11-29 15:22:00,341 INFO Accuracy for class 8: 97.13%
+2026-11-29 15:22:00,341 INFO Accuracy for class 9: 97.82%
+2026-11-29 15:22:00,341 INFO Accuracy of the network on the 10000 images: 98.06%
+2026-11-29 15:22:00,342 INFO Test finished | saved result=/home/lbw/Learning/DL/30MLP-experiment/results/adam_xavier_relu/result.json

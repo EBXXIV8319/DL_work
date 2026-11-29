@@ -1,0 +1,67 @@
+2026-11-29 15:21:11,498 INFO Run started | settings={'name': 'adam_kaiming_gelu', 'optimizer': 'Adam', 'learning_rate': 0.001, 'initialization': 'kaiming_uniform', 'activation': 'gelu', 'momentum': None, 'epochs': 10, 'seed': 42, 'batch_size': 128, 'num_workers': 4} | device=cuda:0
+2026-11-29 15:21:11,498 INFO MNIST training set | root=/home/lbw/Learning/DL/8MLP/data | samples=60000
+2026-11-29 15:21:11,504 INFO Training started | linear_layers=32 | width=128 | blocks=15 | residual_scale=0.1 | loss=CrossEntropyLoss
+2026-11-29 15:21:11,504 INFO Optimizer=Adam | options={'lr': 0.001, 'betas': (0.9, 0.999), 'eps': 1e-08, 'weight_decay': 0, 'amsgrad': False, 'maximize': False, 'foreach': None, 'capturable': False, 'differentiable': False, 'fused': None, 'decoupled_weight_decay': False}
+2026-11-29 15:21:12,639 INFO Epoch 1/10 | batch 100/469 | mean_loss=0.558285
+2026-11-29 15:21:13,280 INFO Epoch 1/10 | batch 200/469 | mean_loss=0.397209
+2026-11-29 15:21:14,027 INFO Epoch 1/10 | batch 300/469 | mean_loss=0.324198
+2026-11-29 15:21:14,791 INFO Epoch 1/10 | batch 400/469 | mean_loss=0.278757
+2026-11-29 15:21:15,280 INFO Epoch 1/10 finished | mean_loss=0.260058
+2026-11-29 15:21:16,010 INFO Epoch 2/10 | batch 100/469 | mean_loss=0.109349
+2026-11-29 15:21:16,646 INFO Epoch 2/10 | batch 200/469 | mean_loss=0.107142
+2026-11-29 15:21:17,244 INFO Epoch 2/10 | batch 300/469 | mean_loss=0.103862
+2026-11-29 15:21:17,878 INFO Epoch 2/10 | batch 400/469 | mean_loss=0.101091
+2026-11-29 15:21:18,306 INFO Epoch 2/10 finished | mean_loss=0.098981
+2026-11-29 15:21:19,113 INFO Epoch 3/10 | batch 100/469 | mean_loss=0.071934
+2026-11-29 15:21:19,876 INFO Epoch 3/10 | batch 200/469 | mean_loss=0.070740
+2026-11-29 15:21:20,461 INFO Epoch 3/10 | batch 300/469 | mean_loss=0.069156
+2026-11-29 15:21:21,075 INFO Epoch 3/10 | batch 400/469 | mean_loss=0.066398
+2026-11-29 15:21:21,498 INFO Epoch 3/10 finished | mean_loss=0.065956
+2026-11-29 15:21:22,182 INFO Epoch 4/10 | batch 100/469 | mean_loss=0.046057
+2026-11-29 15:21:22,797 INFO Epoch 4/10 | batch 200/469 | mean_loss=0.048109
+2026-11-29 15:21:23,463 INFO Epoch 4/10 | batch 300/469 | mean_loss=0.048779
+2026-11-29 15:21:24,049 INFO Epoch 4/10 | batch 400/469 | mean_loss=0.050253
+2026-11-29 15:21:24,457 INFO Epoch 4/10 finished | mean_loss=0.049741
+2026-11-29 15:21:25,114 INFO Epoch 5/10 | batch 100/469 | mean_loss=0.035265
+2026-11-29 15:21:25,710 INFO Epoch 5/10 | batch 200/469 | mean_loss=0.035375
+2026-11-29 15:21:26,351 INFO Epoch 5/10 | batch 300/469 | mean_loss=0.035925
+2026-11-29 15:21:26,994 INFO Epoch 5/10 | batch 400/469 | mean_loss=0.036535
+2026-11-29 15:21:27,474 INFO Epoch 5/10 finished | mean_loss=0.037110
+2026-11-29 15:21:28,192 INFO Epoch 6/10 | batch 100/469 | mean_loss=0.027281
+2026-11-29 15:21:28,849 INFO Epoch 6/10 | batch 200/469 | mean_loss=0.028264
+2026-11-29 15:21:29,511 INFO Epoch 6/10 | batch 300/469 | mean_loss=0.027243
+2026-11-29 15:21:30,138 INFO Epoch 6/10 | batch 400/469 | mean_loss=0.030221
+2026-11-29 15:21:30,584 INFO Epoch 6/10 finished | mean_loss=0.030542
+2026-11-29 15:21:31,311 INFO Epoch 7/10 | batch 100/469 | mean_loss=0.024073
+2026-11-29 15:21:31,937 INFO Epoch 7/10 | batch 200/469 | mean_loss=0.023052
+2026-11-29 15:21:32,551 INFO Epoch 7/10 | batch 300/469 | mean_loss=0.024058
+2026-11-29 15:21:33,181 INFO Epoch 7/10 | batch 400/469 | mean_loss=0.023470
+2026-11-29 15:21:33,668 INFO Epoch 7/10 finished | mean_loss=0.023476
+2026-11-29 15:21:34,366 INFO Epoch 8/10 | batch 100/469 | mean_loss=0.018001
+2026-11-29 15:21:34,991 INFO Epoch 8/10 | batch 200/469 | mean_loss=0.017279
+2026-11-29 15:21:35,636 INFO Epoch 8/10 | batch 300/469 | mean_loss=0.020395
+2026-11-29 15:21:37,720 INFO Epoch 8/10 | batch 400/469 | mean_loss=0.022028
+2026-11-29 15:21:38,187 INFO Epoch 8/10 finished | mean_loss=0.020965
+2026-11-29 15:21:38,909 INFO Epoch 9/10 | batch 100/469 | mean_loss=0.015962
+2026-11-29 15:21:39,556 INFO Epoch 9/10 | batch 200/469 | mean_loss=0.016161
+2026-11-29 15:21:40,257 INFO Epoch 9/10 | batch 300/469 | mean_loss=0.016298
+2026-11-29 15:21:41,012 INFO Epoch 9/10 | batch 400/469 | mean_loss=0.015631
+2026-11-29 15:21:41,454 INFO Epoch 9/10 finished | mean_loss=0.015956
+2026-11-29 15:21:42,117 INFO Epoch 10/10 | batch 100/469 | mean_loss=0.017548
+2026-11-29 15:21:42,719 INFO Epoch 10/10 | batch 200/469 | mean_loss=0.016603
+2026-11-29 15:21:43,395 INFO Epoch 10/10 | batch 300/469 | mean_loss=0.017974
+2026-11-29 15:21:44,080 INFO Epoch 10/10 | batch 400/469 | mean_loss=0.017102
+2026-11-29 15:21:44,542 INFO Epoch 10/10 finished | mean_loss=0.016942
+2026-11-29 15:21:44,542 INFO Evaluating the full MNIST training set
+2026-11-29 15:21:46,132 INFO Accuracy for class 0: 99.97%
+2026-11-29 15:21:46,133 INFO Accuracy for class 1: 99.26%
+2026-11-29 15:21:46,133 INFO Accuracy for class 2: 99.87%
+2026-11-29 15:21:46,133 INFO Accuracy for class 3: 99.54%
+2026-11-29 15:21:46,133 INFO Accuracy for class 4: 99.73%
+2026-11-29 15:21:46,133 INFO Accuracy for class 5: 99.32%
+2026-11-29 15:21:46,133 INFO Accuracy for class 6: 99.97%
+2026-11-29 15:21:46,133 INFO Accuracy for class 7: 99.73%
+2026-11-29 15:21:46,133 INFO Accuracy for class 8: 99.86%
+2026-11-29 15:21:46,133 INFO Accuracy for class 9: 99.71%
+2026-11-29 15:21:46,133 INFO Accuracy of the network on the 60000 images: 99.69%
+2026-11-29 15:21:46,140 INFO Training finished | saved checkpoint=/home/lbw/Learning/DL/30MLP-experiment/results/adam_kaiming_gelu/net.pt

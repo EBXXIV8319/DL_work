@@ -1,0 +1,15 @@
+2026-11-29 15:21:59,696 INFO Run started | settings={'name': 'sgd_kaiming_relu', 'optimizer': 'SGD', 'learning_rate': 0.001, 'initialization': 'kaiming_uniform', 'activation': 'relu', 'momentum': 0.9, 'epochs': 10, 'seed': 42, 'batch_size': 128, 'num_workers': 4} | device=cuda:0
+2026-11-29 15:21:59,696 INFO Loading checkpoint | path=/home/lbw/Learning/DL/30MLP-experiment/results/sgd_kaiming_relu/net.pt
+2026-11-29 15:21:59,715 INFO Evaluating MNIST test set | root=/home/lbw/Learning/DL/8MLP/data | samples=10000 | batch_size=128 | num_workers=4
+2026-11-29 15:22:00,027 INFO Accuracy for class 0: 97.86%
+2026-11-29 15:22:00,027 INFO Accuracy for class 1: 98.33%
+2026-11-29 15:22:00,027 INFO Accuracy for class 2: 91.28%
+2026-11-29 15:22:00,027 INFO Accuracy for class 3: 91.09%
+2026-11-29 15:22:00,027 INFO Accuracy for class 4: 93.69%
+2026-11-29 15:22:00,027 INFO Accuracy for class 5: 88.90%
+2026-11-29 15:22:00,027 INFO Accuracy for class 6: 94.36%
+2026-11-29 15:22:00,027 INFO Accuracy for class 7: 92.12%
+2026-11-29 15:22:00,027 INFO Accuracy for class 8: 90.04%
+2026-11-29 15:22:00,027 INFO Accuracy for class 9: 91.48%
+2026-11-29 15:22:00,027 INFO Accuracy of the network on the 10000 images: 93.01%
+2026-11-29 15:22:00,027 INFO Test finished | saved result=/home/lbw/Learning/DL/30MLP-experiment/results/sgd_kaiming_relu/result.json

@@ -1,0 +1,41 @@
+{
+  "settings": {
+    "name": "sgd_kaiming_relu",
+    "optimizer": "SGD",
+    "learning_rate": 0.001,
+    "initialization": "kaiming_uniform",
+    "activation": "relu",
+    "momentum": 0.9,
+    "epochs": 10,
+    "seed": 42,
+    "batch_size": 128,
+    "num_workers": 4
+  },
+  "optimizer_settings": {
+    "lr": 0.001,
+    "momentum": 0.9,
+    "dampening": 0,
+    "weight_decay": 0,
+    "nesterov": false,
+    "maximize": false,
+    "foreach": null,
+    "differentiable": false,
+    "fused": null
+  },
+  "epoch_losses": [
+    1.2954307291666667,
+    0.5420996419270834,
+    0.4150419921875,
+    0.36314801432291666,
+    0.33269775390625,
+    0.3113052734375,
+    0.2944892903645833,
+    0.28059016927083336,
+    0.26824449869791667,
+    0.25754376627604164
+  ],
+  "train_samples": 60000,
+  "train_accuracy": 0.9289833333333334,
+  "test_samples": 10000,
+  "test_accuracy": 0.9301
+}
