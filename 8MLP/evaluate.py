@@ -1,6 +1,6 @@
 import torch
 
-def evaluate(model,loader,device):
+def evaluate(model, loader, device, *, report=print):
     classes = tuple(range(10))
 
     correct = 0
@@ -28,6 +28,6 @@ def evaluate(model,loader,device):
 
     for classname, correct_count in correct_pred.items():
         accuracy = 100 * float(correct_count) / total_pred[classname]
-        print(f'Accuracy for class: {classname} is {accuracy:.2f} %')
+        report(f'Accuracy for class: {classname} is {accuracy:.2f} %')
 
-    print(f'Accuracy of the network on the {total} images: {100 * correct / total:.2f} %')
+    report(f'Accuracy of the network on the {total} images: {100 * correct / total:.2f} %')

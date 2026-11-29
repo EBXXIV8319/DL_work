@@ -1,12 +1,20 @@
+import logging
+from pathlib import Path
+
 import torch
-from linear import Net #网络
+from linear import Linear, Net #网络
 from evaluate import evaluate
 import torch.optim as optim #优化器
 from torchvision import datasets #数据集
 from torchvision.transforms import v2 #数据集预处理变换
-from pathlib import Path
+
+
+logger = logging.getLogger(__name__)
+LOG_PATH = Path(__file__).resolve().with_name("train.log")
+
 
 def main():
+    logger.info("Run started | log=%s", LOG_PATH)
     device = torch.device("cuda:0" if torch.cuda.is_available() else "cpu")
 
     transform = v2.Compose(
@@ -14,7 +22,7 @@ def main():
     )
     batch_size = 4
 
-    print("Downloading/Loading dataset")
+    logger.info("Loading MNIST training data | device=%s", device)
     trainset = datasets.MNIST(
         root='./data',
         train=True,
@@ -23,29 +31,44 @@ def main():
     )
     trainloader = torch.utils.data.DataLoader(trainset,batch_size=batch_size,shuffle=True,num_workers=8)
 
-    PATH = "./net.pt"
-    p = Path(PATH)
-    if p.exists():
-        print("Weight exists,eval")
+    checkpoint = Path("net.pt")
+    if checkpoint.exists():
+        logger.info("Evaluating existing checkpoint | path=%s", checkpoint.resolve())
         net = Net()
-        net.load_state_dict(torch.load(PATH, weights_only=True))
+        net.load_state_dict(torch.load(checkpoint, weights_only=True, map_location=device))
         net = net.to(device)
-        evaluate(net,trainloader,device)
+        evaluate(net, trainloader, device, report=logger.info)
     else:
-        print("Weight doesn't exists,train and eval")
-        train(trainloader,device)
+        train(trainloader, device)
 
-def train(trainloader,device):
+
+def train(trainloader, device):
     net = Net()
     net = net.to(device)
 
     criterion = torch.nn.CrossEntropyLoss() #交叉熵损失
     optimizer = optim.SGD(net.parameters(),lr=0.001,momentum=0.9)
 
-    for epoch in range(10):
-        running_loss = 0.0
-        for i,data in enumerate(trainloader,0):
-            inputs,labels = data
+    epochs = 10
+    layers = [module for module in net.modules() if isinstance(module, Linear)]
+    widths = [layers[0].in_features, *(layer.out_features for layer in layers)]
+    settings = optimizer.param_groups[0]
+    logger.info(
+        "Training started | model=%s | widths=%s | epochs=%d | batch_size=%d | "
+        "samples=%d | num_workers=%d | seed=%d",
+        type(net).__name__, widths, epochs, trainloader.batch_size,
+        len(trainloader.dataset), trainloader.num_workers, torch.initial_seed(),
+    )
+    logger.info(
+        "Optimizer=%s | lr=%g | momentum=%g | weight_decay=%g | loss=%s",
+        type(optimizer).__name__, settings["lr"], settings["momentum"],
+        settings["weight_decay"], type(criterion).__name__,
+    )
+
+    for epoch in range(1, epochs + 1):
+        epoch_loss = torch.zeros((), device=device)
+        samples_seen = 0
+        for step, (inputs, labels) in enumerate(trainloader, start=1):
             inputs = inputs.to(device)
             labels = labels.to(device)
 
@@ -57,16 +80,39 @@ def train(trainloader,device):
             loss.backward()
             optimizer.step()
 
-            running_loss += loss.item()
-            if i % 2000 == 1999:
-                print(f'[{epoch + 1}, {i + 1:5d}] loss: {running_loss / 2000:.3f}')
-                running_loss = 0.0
+            batch_samples = labels.numel()
+            epoch_loss += loss.detach() * batch_samples
+            samples_seen += batch_samples
+            if step % 2000 == 0:
+                logger.info(
+                    "Epoch %d/%d | batch %d/%d | mean_loss=%.6f",
+                    epoch, epochs, step, len(trainloader), epoch_loss.item() / samples_seen,
+                )
 
-    print('Finished Training')
-    PATH = './net.pt'
-    torch.save(net.state_dict(),PATH)
+        logger.info(
+            "Epoch %d/%d finished | mean_loss=%.6f",
+            epoch, epochs, epoch_loss.item() / samples_seen,
+        )
 
-    evaluate(net,trainloader,device)
+    checkpoint = Path("net.pt")
+    torch.save(net.state_dict(), checkpoint)
+    logger.info("Training finished | saved checkpoint=%s", checkpoint.resolve())
+
+    logger.info("Evaluating the training set")
+    evaluate(net, trainloader, device, report=logger.info)
+
 
 if __name__ == "__main__":
-    main()
+    logging.basicConfig(
+        level=logging.INFO,
+        format="%(asctime)s %(levelname)s %(message)s",
+        handlers=[
+            logging.StreamHandler(),
+            logging.FileHandler(LOG_PATH, mode="a", encoding="utf-8"),
+        ],
+    )
+    try:
+        main()
+    except Exception:
+        logger.exception("Run failed")
+        raise
