@@ -1,0 +1,13 @@
+{
+  "model": "cnn",
+  "epochs": 120,
+  "parameters": 1563514,
+  "training_seconds": 759.2832680230022,
+  "train_samples": 50000,
+  "train_accuracy": 1.0,
+  "train_passed": true,
+  "test_samples": 10000,
+  "test_accuracy": 0.916,
+  "test_passed": true,
+  "passed": true
+}

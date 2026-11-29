@@ -1,0 +1,14 @@
+2026-11-29 17:21:35,124 INFO Run started | model=vit | device=cuda:0 | checkpoint=/home/lbw/Learning/DL/30MLP-CIFAR/results/vit/net.pt
+2026-11-29 17:21:35,205 INFO Evaluating CIFAR-10 test set | epochs=120 | samples=10000 | root=/home/lbw/Learning/DL/30MLP-CIFAR/data | batch_size=128 | num_workers=4
+2026-11-29 17:21:36,006 INFO Accuracy for class airplane: 84.50% (845/1000)
+2026-11-29 17:21:36,007 INFO Accuracy for class automobile: 89.70% (897/1000)
+2026-11-29 17:21:36,007 INFO Accuracy for class bird: 75.10% (751/1000)
+2026-11-29 17:21:36,007 INFO Accuracy for class cat: 65.50% (655/1000)
+2026-11-29 17:21:36,007 INFO Accuracy for class deer: 79.40% (794/1000)
+2026-11-29 17:21:36,007 INFO Accuracy for class dog: 73.10% (731/1000)
+2026-11-29 17:21:36,007 INFO Accuracy for class frog: 87.90% (879/1000)
+2026-11-29 17:21:36,007 INFO Accuracy for class horse: 85.10% (851/1000)
+2026-11-29 17:21:36,007 INFO Accuracy for class ship: 90.30% (903/1000)
+2026-11-29 17:21:36,007 INFO Accuracy for class truck: 88.30% (883/1000)
+2026-11-29 17:21:36,007 INFO Accuracy on 10000 images: 81.89% (8189/10000)
+2026-11-29 17:21:36,007 INFO Final gates | train=100.0000% (required > 90%) | test=81.8900% (required > 50%) | passed=True

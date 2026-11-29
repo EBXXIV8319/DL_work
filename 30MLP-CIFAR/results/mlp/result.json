@@ -1,0 +1,13 @@
+{
+  "model": "mlp",
+  "epochs": 120,
+  "parameters": 605834,
+  "training_seconds": 597.4142122990015,
+  "train_samples": 50000,
+  "train_accuracy": 1.0,
+  "train_passed": true,
+  "test_samples": 10000,
+  "test_accuracy": 0.8121,
+  "test_passed": true,
+  "passed": true
+}

@@ -1,0 +1,14 @@
+2026-11-29 17:21:33,469 INFO Run started | model=mlp | device=cuda:0 | checkpoint=/home/lbw/Learning/DL/30MLP-CIFAR/results/mlp/net.pt
+2026-11-29 17:21:33,664 INFO Evaluating CIFAR-10 test set | epochs=120 | samples=10000 | root=/home/lbw/Learning/DL/30MLP-CIFAR/data | batch_size=128 | num_workers=4
+2026-11-29 17:21:34,465 INFO Accuracy for class airplane: 84.00% (840/1000)
+2026-11-29 17:21:34,465 INFO Accuracy for class automobile: 91.20% (912/1000)
+2026-11-29 17:21:34,465 INFO Accuracy for class bird: 75.00% (750/1000)
+2026-11-29 17:21:34,465 INFO Accuracy for class cat: 63.50% (635/1000)
+2026-11-29 17:21:34,465 INFO Accuracy for class deer: 79.00% (790/1000)
+2026-11-29 17:21:34,465 INFO Accuracy for class dog: 72.60% (726/1000)
+2026-11-29 17:21:34,465 INFO Accuracy for class frog: 85.50% (855/1000)
+2026-11-29 17:21:34,465 INFO Accuracy for class horse: 83.40% (834/1000)
+2026-11-29 17:21:34,465 INFO Accuracy for class ship: 89.50% (895/1000)
+2026-11-29 17:21:34,465 INFO Accuracy for class truck: 88.40% (884/1000)
+2026-11-29 17:21:34,465 INFO Accuracy on 10000 images: 81.21% (8121/10000)
+2026-11-29 17:21:34,466 INFO Final gates | train=100.0000% (required > 90%) | test=81.2100% (required > 50%) | passed=True

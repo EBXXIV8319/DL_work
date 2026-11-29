@@ -1,0 +1,13 @@
+{
+  "model": "vit",
+  "epochs": 120,
+  "parameters": 1606026,
+  "training_seconds": 827.6431196729973,
+  "train_samples": 50000,
+  "train_accuracy": 1.0,
+  "train_passed": true,
+  "test_samples": 10000,
+  "test_accuracy": 0.8189,
+  "test_passed": true,
+  "passed": true
+}

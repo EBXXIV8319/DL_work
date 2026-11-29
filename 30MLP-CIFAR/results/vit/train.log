@@ -1,0 +1,498 @@
+2026-11-29 17:06:14,074 INFO Run started | model=vit | device=cuda:0 | checkpoint=/home/lbw/Learning/DL/30MLP-CIFAR/results/vit/net.pt
+2026-11-29 17:06:14,109 INFO Model=VisionTransformer | parameters=1606026
+2026-11-29 17:06:14,595 INFO CIFAR-10 training set | root=/home/lbw/Learning/DL/30MLP-CIFAR/data | samples=50000
+2026-11-29 17:06:15,053 INFO Training started | optimizer=AdamW | options={'lr': 0.0007, 'betas': (0.9, 0.999), 'eps': 1e-08, 'weight_decay': 0.01, 'amsgrad': False, 'maximize': False, 'foreach': None, 'capturable': False, 'differentiable': False, 'fused': None, 'decoupled_weight_decay': True} | loss=CrossEntropyLoss | from_epoch=0 | epochs=120 | warmup=5 | last_clean_epochs=20 | seed=42 | batch_size=128 | num_workers=4
+2026-11-29 17:06:16,875 INFO Epoch 1/120 | batch 100/391 | mean_loss=2.034410
+2026-11-29 17:06:18,623 INFO Epoch 1/120 | batch 200/391 | mean_loss=1.961560
+2026-11-29 17:06:20,322 INFO Epoch 1/120 | batch 300/391 | mean_loss=1.905194
+2026-11-29 17:06:21,908 INFO Epoch 1/120 finished | phase=augmented | lr=0.00014000 | mean_loss=1.867047
+2026-11-29 17:06:23,589 INFO Epoch 2/120 | batch 100/391 | mean_loss=1.729463
+2026-11-29 17:06:25,208 INFO Epoch 2/120 | batch 200/391 | mean_loss=1.678954
+2026-11-29 17:06:26,974 INFO Epoch 2/120 | batch 300/391 | mean_loss=1.633030
+2026-11-29 17:06:28,524 INFO Epoch 2/120 finished | phase=augmented | lr=0.00028000 | mean_loss=1.597343
+2026-11-29 17:06:30,180 INFO Epoch 3/120 | batch 100/391 | mean_loss=1.494954
+2026-11-29 17:06:31,770 INFO Epoch 3/120 | batch 200/391 | mean_loss=1.467848
+2026-11-29 17:06:33,406 INFO Epoch 3/120 | batch 300/391 | mean_loss=1.437444
+2026-11-29 17:06:34,923 INFO Epoch 3/120 finished | phase=augmented | lr=0.00042000 | mean_loss=1.420712
+2026-11-29 17:06:36,654 INFO Epoch 4/120 | batch 100/391 | mean_loss=1.350795
+2026-11-29 17:06:38,357 INFO Epoch 4/120 | batch 200/391 | mean_loss=1.343439
+2026-11-29 17:06:40,064 INFO Epoch 4/120 | batch 300/391 | mean_loss=1.330719
+2026-11-29 17:06:41,697 INFO Epoch 4/120 finished | phase=augmented | lr=0.00056000 | mean_loss=1.317477
+2026-11-29 17:06:43,452 INFO Epoch 5/120 | batch 100/391 | mean_loss=1.295854
+2026-11-29 17:06:45,249 INFO Epoch 5/120 | batch 200/391 | mean_loss=1.287658
+2026-11-29 17:06:48,389 INFO Epoch 5/120 | batch 300/391 | mean_loss=1.273818
+2026-11-29 17:06:49,961 INFO Epoch 5/120 finished | phase=augmented | lr=0.00070000 | mean_loss=1.265548
+2026-11-29 17:06:52,017 INFO Epoch 6/120 | batch 100/391 | mean_loss=1.228388
+2026-11-29 17:06:54,056 INFO Epoch 6/120 | batch 200/391 | mean_loss=1.206901
+2026-11-29 17:06:56,114 INFO Epoch 6/120 | batch 300/391 | mean_loss=1.198220
+2026-11-29 17:06:57,631 INFO Epoch 6/120 finished | phase=augmented | lr=0.00070000 | mean_loss=1.194646
+2026-11-29 17:06:59,298 INFO Epoch 7/120 | batch 100/391 | mean_loss=1.117484
+2026-11-29 17:07:01,037 INFO Epoch 7/120 | batch 200/391 | mean_loss=1.125518
+2026-11-29 17:07:02,816 INFO Epoch 7/120 | batch 300/391 | mean_loss=1.124039
+2026-11-29 17:07:04,493 INFO Epoch 7/120 finished | phase=augmented | lr=0.00069987 | mean_loss=1.119335
+2026-11-29 17:07:06,405 INFO Epoch 8/120 | batch 100/391 | mean_loss=1.070529
+2026-11-29 17:07:08,113 INFO Epoch 8/120 | batch 200/391 | mean_loss=1.069184
+2026-11-29 17:07:09,819 INFO Epoch 8/120 | batch 300/391 | mean_loss=1.060715
+2026-11-29 17:07:11,373 INFO Epoch 8/120 finished | phase=augmented | lr=0.00069950 | mean_loss=1.054534
+2026-11-29 17:07:13,417 INFO Epoch 9/120 | batch 100/391 | mean_loss=1.008626
+2026-11-29 17:07:15,197 INFO Epoch 9/120 | batch 200/391 | mean_loss=1.009965
+2026-11-29 17:07:16,863 INFO Epoch 9/120 | batch 300/391 | mean_loss=1.003078
+2026-11-29 17:07:18,524 INFO Epoch 9/120 finished | phase=augmented | lr=0.00069886 | mean_loss=0.995160
+2026-11-29 17:07:21,689 INFO Epoch 10/120 | batch 100/391 | mean_loss=0.972696
+2026-11-29 17:07:23,530 INFO Epoch 10/120 | batch 200/391 | mean_loss=0.969551
+2026-11-29 17:07:25,201 INFO Epoch 10/120 | batch 300/391 | mean_loss=0.958723
+2026-11-29 17:07:26,713 INFO Epoch 10/120 finished | phase=augmented | lr=0.00069798 | mean_loss=0.955415
+2026-11-29 17:07:28,480 INFO Epoch 11/120 | batch 100/391 | mean_loss=0.920322
+2026-11-29 17:07:30,244 INFO Epoch 11/120 | batch 200/391 | mean_loss=0.914478
+2026-11-29 17:07:32,114 INFO Epoch 11/120 | batch 300/391 | mean_loss=0.908526
+2026-11-29 17:07:33,630 INFO Epoch 11/120 finished | phase=augmented | lr=0.00069685 | mean_loss=0.905785
+2026-11-29 17:07:35,290 INFO Epoch 12/120 | batch 100/391 | mean_loss=0.865203
+2026-11-29 17:07:36,870 INFO Epoch 12/120 | batch 200/391 | mean_loss=0.872087
+2026-11-29 17:07:38,676 INFO Epoch 12/120 | batch 300/391 | mean_loss=0.863905
+2026-11-29 17:07:40,312 INFO Epoch 12/120 finished | phase=augmented | lr=0.00069547 | mean_loss=0.861757
+2026-11-29 17:07:42,023 INFO Epoch 13/120 | batch 100/391 | mean_loss=0.823243
+2026-11-29 17:07:43,700 INFO Epoch 13/120 | batch 200/391 | mean_loss=0.821381
+2026-11-29 17:07:45,488 INFO Epoch 13/120 | batch 300/391 | mean_loss=0.820078
+2026-11-29 17:07:46,977 INFO Epoch 13/120 finished | phase=augmented | lr=0.00069383 | mean_loss=0.822599
+2026-11-29 17:07:48,885 INFO Epoch 14/120 | batch 100/391 | mean_loss=0.795777
+2026-11-29 17:07:50,530 INFO Epoch 14/120 | batch 200/391 | mean_loss=0.799546
+2026-11-29 17:07:52,144 INFO Epoch 14/120 | batch 300/391 | mean_loss=0.796703
+2026-11-29 17:07:53,633 INFO Epoch 14/120 finished | phase=augmented | lr=0.00069195 | mean_loss=0.795290
+2026-11-29 17:07:57,080 INFO Epoch 15/120 | batch 100/391 | mean_loss=0.753606
+2026-11-29 17:07:58,779 INFO Epoch 15/120 | batch 200/391 | mean_loss=0.776825
+2026-11-29 17:08:00,453 INFO Epoch 15/120 | batch 300/391 | mean_loss=0.768974
+2026-11-29 17:08:01,995 INFO Epoch 15/120 finished | phase=augmented | lr=0.00068983 | mean_loss=0.769858
+2026-11-29 17:08:03,772 INFO Epoch 16/120 | batch 100/391 | mean_loss=0.751748
+2026-11-29 17:08:05,621 INFO Epoch 16/120 | batch 200/391 | mean_loss=0.744757
+2026-11-29 17:08:07,333 INFO Epoch 16/120 | batch 300/391 | mean_loss=0.741212
+2026-11-29 17:08:08,783 INFO Epoch 16/120 finished | phase=augmented | lr=0.00068745 | mean_loss=0.739210
+2026-11-29 17:08:10,460 INFO Epoch 17/120 | batch 100/391 | mean_loss=0.715872
+2026-11-29 17:08:12,141 INFO Epoch 17/120 | batch 200/391 | mean_loss=0.718443
+2026-11-29 17:08:13,964 INFO Epoch 17/120 | batch 300/391 | mean_loss=0.724075
+2026-11-29 17:08:15,546 INFO Epoch 17/120 finished | phase=augmented | lr=0.00068484 | mean_loss=0.721179
+2026-11-29 17:08:17,295 INFO Epoch 18/120 | batch 100/391 | mean_loss=0.681351
+2026-11-29 17:08:18,992 INFO Epoch 18/120 | batch 200/391 | mean_loss=0.694117
+2026-11-29 17:08:20,719 INFO Epoch 18/120 | batch 300/391 | mean_loss=0.694579
+2026-11-29 17:08:22,377 INFO Epoch 18/120 finished | phase=augmented | lr=0.00068198 | mean_loss=0.691885
+2026-11-29 17:08:24,210 INFO Epoch 19/120 | batch 100/391 | mean_loss=0.661598
+2026-11-29 17:08:26,108 INFO Epoch 19/120 | batch 200/391 | mean_loss=0.669770
+2026-11-29 17:08:29,340 INFO Epoch 19/120 | batch 300/391 | mean_loss=0.670222
+2026-11-29 17:08:31,019 INFO Epoch 19/120 finished | phase=augmented | lr=0.00067889 | mean_loss=0.675379
+2026-11-29 17:08:32,934 INFO Epoch 20/120 | batch 100/391 | mean_loss=0.646195
+2026-11-29 17:08:34,764 INFO Epoch 20/120 | batch 200/391 | mean_loss=0.654237
+2026-11-29 17:08:36,549 INFO Epoch 20/120 | batch 300/391 | mean_loss=0.652514
+2026-11-29 17:08:38,167 INFO Epoch 20/120 finished | phase=augmented | lr=0.00067556 | mean_loss=0.653132
+2026-11-29 17:08:40,013 INFO Epoch 21/120 | batch 100/391 | mean_loss=0.622478
+2026-11-29 17:08:41,774 INFO Epoch 21/120 | batch 200/391 | mean_loss=0.629912
+2026-11-29 17:08:43,625 INFO Epoch 21/120 | batch 300/391 | mean_loss=0.635003
+2026-11-29 17:08:45,269 INFO Epoch 21/120 finished | phase=augmented | lr=0.00067199 | mean_loss=0.630271
+2026-11-29 17:08:47,049 INFO Epoch 22/120 | batch 100/391 | mean_loss=0.592723
+2026-11-29 17:08:48,882 INFO Epoch 22/120 | batch 200/391 | mean_loss=0.604889
+2026-11-29 17:08:50,576 INFO Epoch 22/120 | batch 300/391 | mean_loss=0.611031
+2026-11-29 17:08:52,135 INFO Epoch 22/120 finished | phase=augmented | lr=0.00066820 | mean_loss=0.611931
+2026-11-29 17:08:53,992 INFO Epoch 23/120 | batch 100/391 | mean_loss=0.569220
+2026-11-29 17:08:55,959 INFO Epoch 23/120 | batch 200/391 | mean_loss=0.579974
+2026-11-29 17:08:57,817 INFO Epoch 23/120 | batch 300/391 | mean_loss=0.584666
+2026-11-29 17:08:59,368 INFO Epoch 23/120 finished | phase=augmented | lr=0.00066417 | mean_loss=0.590704
+2026-11-29 17:09:01,166 INFO Epoch 24/120 | batch 100/391 | mean_loss=0.564965
+2026-11-29 17:09:04,499 INFO Epoch 24/120 | batch 200/391 | mean_loss=0.565045
+2026-11-29 17:09:06,348 INFO Epoch 24/120 | batch 300/391 | mean_loss=0.567765
+2026-11-29 17:09:07,962 INFO Epoch 24/120 finished | phase=augmented | lr=0.00065993 | mean_loss=0.571320
+2026-11-29 17:09:09,702 INFO Epoch 25/120 | batch 100/391 | mean_loss=0.548492
+2026-11-29 17:09:11,307 INFO Epoch 25/120 | batch 200/391 | mean_loss=0.550798
+2026-11-29 17:09:12,962 INFO Epoch 25/120 | batch 300/391 | mean_loss=0.549664
+2026-11-29 17:09:14,513 INFO Epoch 25/120 finished | phase=augmented | lr=0.00065545 | mean_loss=0.551168
+2026-11-29 17:09:16,415 INFO Epoch 26/120 | batch 100/391 | mean_loss=0.519076
+2026-11-29 17:09:18,099 INFO Epoch 26/120 | batch 200/391 | mean_loss=0.527860
+2026-11-29 17:09:19,869 INFO Epoch 26/120 | batch 300/391 | mean_loss=0.532647
+2026-11-29 17:09:21,557 INFO Epoch 26/120 finished | phase=augmented | lr=0.00065076 | mean_loss=0.534999
+2026-11-29 17:09:23,352 INFO Epoch 27/120 | batch 100/391 | mean_loss=0.504304
+2026-11-29 17:09:25,109 INFO Epoch 27/120 | batch 200/391 | mean_loss=0.513205
+2026-11-29 17:09:26,929 INFO Epoch 27/120 | batch 300/391 | mean_loss=0.512939
+2026-11-29 17:09:28,599 INFO Epoch 27/120 finished | phase=augmented | lr=0.00064586 | mean_loss=0.517105
+2026-11-29 17:09:30,494 INFO Epoch 28/120 | batch 100/391 | mean_loss=0.481231
+2026-11-29 17:09:32,452 INFO Epoch 28/120 | batch 200/391 | mean_loss=0.487806
+2026-11-29 17:09:34,208 INFO Epoch 28/120 | batch 300/391 | mean_loss=0.496054
+2026-11-29 17:09:35,779 INFO Epoch 28/120 finished | phase=augmented | lr=0.00064074 | mean_loss=0.498664
+2026-11-29 17:09:37,622 INFO Epoch 29/120 | batch 100/391 | mean_loss=0.469669
+2026-11-29 17:09:39,332 INFO Epoch 29/120 | batch 200/391 | mean_loss=0.474524
+2026-11-29 17:09:41,084 INFO Epoch 29/120 | batch 300/391 | mean_loss=0.484666
+2026-11-29 17:09:42,892 INFO Epoch 29/120 finished | phase=augmented | lr=0.00063542 | mean_loss=0.485100
+2026-11-29 17:09:44,770 INFO Epoch 30/120 | batch 100/391 | mean_loss=0.457616
+2026-11-29 17:09:46,662 INFO Epoch 30/120 | batch 200/391 | mean_loss=0.458879
+2026-11-29 17:09:48,481 INFO Epoch 30/120 | batch 300/391 | mean_loss=0.467080
+2026-11-29 17:09:50,009 INFO Epoch 30/120 finished | phase=augmented | lr=0.00062989 | mean_loss=0.469882
+2026-11-29 17:09:53,844 INFO Epoch 31/120 | batch 100/391 | mean_loss=0.459590
+2026-11-29 17:09:55,626 INFO Epoch 31/120 | batch 200/391 | mean_loss=0.459376
+2026-11-29 17:09:57,358 INFO Epoch 31/120 | batch 300/391 | mean_loss=0.456992
+2026-11-29 17:09:59,037 INFO Epoch 31/120 finished | phase=augmented | lr=0.00062416 | mean_loss=0.459546
+2026-11-29 17:10:00,784 INFO Epoch 32/120 | batch 100/391 | mean_loss=0.419662
+2026-11-29 17:10:02,666 INFO Epoch 32/120 | batch 200/391 | mean_loss=0.427033
+2026-11-29 17:10:04,505 INFO Epoch 32/120 | batch 300/391 | mean_loss=0.432351
+2026-11-29 17:10:06,092 INFO Epoch 32/120 finished | phase=augmented | lr=0.00061824 | mean_loss=0.435549
+2026-11-29 17:10:07,916 INFO Epoch 33/120 | batch 100/391 | mean_loss=0.417117
+2026-11-29 17:10:09,759 INFO Epoch 33/120 | batch 200/391 | mean_loss=0.420053
+2026-11-29 17:10:11,631 INFO Epoch 33/120 | batch 300/391 | mean_loss=0.419722
+2026-11-29 17:10:13,211 INFO Epoch 33/120 finished | phase=augmented | lr=0.00061213 | mean_loss=0.426962
+2026-11-29 17:10:14,993 INFO Epoch 34/120 | batch 100/391 | mean_loss=0.382774
+2026-11-29 17:10:16,726 INFO Epoch 34/120 | batch 200/391 | mean_loss=0.395402
+2026-11-29 17:10:18,749 INFO Epoch 34/120 | batch 300/391 | mean_loss=0.407267
+2026-11-29 17:10:20,285 INFO Epoch 34/120 finished | phase=augmented | lr=0.00060583 | mean_loss=0.408294
+2026-11-29 17:10:22,120 INFO Epoch 35/120 | batch 100/391 | mean_loss=0.373537
+2026-11-29 17:10:23,992 INFO Epoch 35/120 | batch 200/391 | mean_loss=0.385551
+2026-11-29 17:10:27,419 INFO Epoch 35/120 | batch 300/391 | mean_loss=0.387990
+2026-11-29 17:10:29,194 INFO Epoch 35/120 finished | phase=augmented | lr=0.00059935 | mean_loss=0.393057
+2026-11-29 17:10:31,031 INFO Epoch 36/120 | batch 100/391 | mean_loss=0.349802
+2026-11-29 17:10:33,010 INFO Epoch 36/120 | batch 200/391 | mean_loss=0.362064
+2026-11-29 17:10:35,059 INFO Epoch 36/120 | batch 300/391 | mean_loss=0.373585
+2026-11-29 17:10:36,834 INFO Epoch 36/120 finished | phase=augmented | lr=0.00059270 | mean_loss=0.377799
+2026-11-29 17:10:38,679 INFO Epoch 37/120 | batch 100/391 | mean_loss=0.366332
+2026-11-29 17:10:40,462 INFO Epoch 37/120 | batch 200/391 | mean_loss=0.364400
+2026-11-29 17:10:42,313 INFO Epoch 37/120 | batch 300/391 | mean_loss=0.368522
+2026-11-29 17:10:44,086 INFO Epoch 37/120 finished | phase=augmented | lr=0.00058587 | mean_loss=0.370564
+2026-11-29 17:10:45,918 INFO Epoch 38/120 | batch 100/391 | mean_loss=0.335227
+2026-11-29 17:10:47,735 INFO Epoch 38/120 | batch 200/391 | mean_loss=0.346831
+2026-11-29 17:10:49,788 INFO Epoch 38/120 | batch 300/391 | mean_loss=0.349294
+2026-11-29 17:10:51,343 INFO Epoch 38/120 finished | phase=augmented | lr=0.00057888 | mean_loss=0.353871
+2026-11-29 17:10:53,283 INFO Epoch 39/120 | batch 100/391 | mean_loss=0.317289
+2026-11-29 17:10:54,976 INFO Epoch 39/120 | batch 200/391 | mean_loss=0.335496
+2026-11-29 17:10:56,814 INFO Epoch 39/120 | batch 300/391 | mean_loss=0.336342
+2026-11-29 17:10:58,439 INFO Epoch 39/120 finished | phase=augmented | lr=0.00057173 | mean_loss=0.341530
+2026-11-29 17:11:01,889 INFO Epoch 40/120 | batch 100/391 | mean_loss=0.295685
+2026-11-29 17:11:03,608 INFO Epoch 40/120 | batch 200/391 | mean_loss=0.311370
+2026-11-29 17:11:05,285 INFO Epoch 40/120 | batch 300/391 | mean_loss=0.314487
+2026-11-29 17:11:06,872 INFO Epoch 40/120 finished | phase=augmented | lr=0.00056442 | mean_loss=0.318293
+2026-11-29 17:11:08,698 INFO Epoch 41/120 | batch 100/391 | mean_loss=0.295274
+2026-11-29 17:11:10,411 INFO Epoch 41/120 | batch 200/391 | mean_loss=0.305557
+2026-11-29 17:11:12,123 INFO Epoch 41/120 | batch 300/391 | mean_loss=0.309248
+2026-11-29 17:11:13,765 INFO Epoch 41/120 finished | phase=augmented | lr=0.00055696 | mean_loss=0.314410
+2026-11-29 17:11:15,624 INFO Epoch 42/120 | batch 100/391 | mean_loss=0.287382
+2026-11-29 17:11:17,363 INFO Epoch 42/120 | batch 200/391 | mean_loss=0.290624
+2026-11-29 17:11:19,157 INFO Epoch 42/120 | batch 300/391 | mean_loss=0.295724
+2026-11-29 17:11:20,744 INFO Epoch 42/120 finished | phase=augmented | lr=0.00054936 | mean_loss=0.296013
+2026-11-29 17:11:22,507 INFO Epoch 43/120 | batch 100/391 | mean_loss=0.260338
+2026-11-29 17:11:24,221 INFO Epoch 43/120 | batch 200/391 | mean_loss=0.274807
+2026-11-29 17:11:25,921 INFO Epoch 43/120 | batch 300/391 | mean_loss=0.281197
+2026-11-29 17:11:27,489 INFO Epoch 43/120 finished | phase=augmented | lr=0.00054162 | mean_loss=0.284325
+2026-11-29 17:11:29,333 INFO Epoch 44/120 | batch 100/391 | mean_loss=0.258548
+2026-11-29 17:11:31,154 INFO Epoch 44/120 | batch 200/391 | mean_loss=0.270994
+2026-11-29 17:11:34,861 INFO Epoch 44/120 | batch 300/391 | mean_loss=0.274141
+2026-11-29 17:11:36,578 INFO Epoch 44/120 finished | phase=augmented | lr=0.00053375 | mean_loss=0.274419
+2026-11-29 17:11:38,489 INFO Epoch 45/120 | batch 100/391 | mean_loss=0.246993
+2026-11-29 17:11:40,288 INFO Epoch 45/120 | batch 200/391 | mean_loss=0.247868
+2026-11-29 17:11:42,081 INFO Epoch 45/120 | batch 300/391 | mean_loss=0.252285
+2026-11-29 17:11:43,699 INFO Epoch 45/120 finished | phase=augmented | lr=0.00052575 | mean_loss=0.258483
+2026-11-29 17:11:45,581 INFO Epoch 46/120 | batch 100/391 | mean_loss=0.239168
+2026-11-29 17:11:47,360 INFO Epoch 46/120 | batch 200/391 | mean_loss=0.238723
+2026-11-29 17:11:49,099 INFO Epoch 46/120 | batch 300/391 | mean_loss=0.246376
+2026-11-29 17:11:50,728 INFO Epoch 46/120 finished | phase=augmented | lr=0.00051763 | mean_loss=0.246582
+2026-11-29 17:11:52,597 INFO Epoch 47/120 | batch 100/391 | mean_loss=0.229575
+2026-11-29 17:11:54,588 INFO Epoch 47/120 | batch 200/391 | mean_loss=0.235078
+2026-11-29 17:11:56,574 INFO Epoch 47/120 | batch 300/391 | mean_loss=0.236472
+2026-11-29 17:11:58,424 INFO Epoch 47/120 finished | phase=augmented | lr=0.00050940 | mean_loss=0.240886
+2026-11-29 17:12:00,232 INFO Epoch 48/120 | batch 100/391 | mean_loss=0.211315
+2026-11-29 17:12:02,201 INFO Epoch 48/120 | batch 200/391 | mean_loss=0.221117
+2026-11-29 17:12:04,359 INFO Epoch 48/120 | batch 300/391 | mean_loss=0.224192
+2026-11-29 17:12:06,249 INFO Epoch 48/120 finished | phase=augmented | lr=0.00050106 | mean_loss=0.229935
+2026-11-29 17:12:09,507 INFO Epoch 49/120 | batch 100/391 | mean_loss=0.224611
+2026-11-29 17:12:11,131 INFO Epoch 49/120 | batch 200/391 | mean_loss=0.219485
+2026-11-29 17:12:12,911 INFO Epoch 49/120 | batch 300/391 | mean_loss=0.219071
+2026-11-29 17:12:14,426 INFO Epoch 49/120 finished | phase=augmented | lr=0.00049262 | mean_loss=0.221268
+2026-11-29 17:12:16,134 INFO Epoch 50/120 | batch 100/391 | mean_loss=0.192635
+2026-11-29 17:12:17,788 INFO Epoch 50/120 | batch 200/391 | mean_loss=0.197958
+2026-11-29 17:12:19,466 INFO Epoch 50/120 | batch 300/391 | mean_loss=0.206000
+2026-11-29 17:12:20,983 INFO Epoch 50/120 finished | phase=augmented | lr=0.00048409 | mean_loss=0.210629
+2026-11-29 17:12:22,703 INFO Epoch 51/120 | batch 100/391 | mean_loss=0.186594
+2026-11-29 17:12:24,475 INFO Epoch 51/120 | batch 200/391 | mean_loss=0.188439
+2026-11-29 17:12:26,333 INFO Epoch 51/120 | batch 300/391 | mean_loss=0.189606
+2026-11-29 17:12:28,057 INFO Epoch 51/120 finished | phase=augmented | lr=0.00047546 | mean_loss=0.196186
+2026-11-29 17:12:30,056 INFO Epoch 52/120 | batch 100/391 | mean_loss=0.180245
+2026-11-29 17:12:31,957 INFO Epoch 52/120 | batch 200/391 | mean_loss=0.188314
+2026-11-29 17:12:33,884 INFO Epoch 52/120 | batch 300/391 | mean_loss=0.186969
+2026-11-29 17:12:35,614 INFO Epoch 52/120 finished | phase=augmented | lr=0.00046676 | mean_loss=0.189118
+2026-11-29 17:12:37,563 INFO Epoch 53/120 | batch 100/391 | mean_loss=0.159814
+2026-11-29 17:12:39,472 INFO Epoch 53/120 | batch 200/391 | mean_loss=0.167613
+2026-11-29 17:12:42,930 INFO Epoch 53/120 | batch 300/391 | mean_loss=0.172721
+2026-11-29 17:12:44,673 INFO Epoch 53/120 finished | phase=augmented | lr=0.00045797 | mean_loss=0.176278
+2026-11-29 17:12:46,639 INFO Epoch 54/120 | batch 100/391 | mean_loss=0.151826
+2026-11-29 17:12:48,417 INFO Epoch 54/120 | batch 200/391 | mean_loss=0.160465
+2026-11-29 17:12:50,199 INFO Epoch 54/120 | batch 300/391 | mean_loss=0.168878
+2026-11-29 17:12:51,851 INFO Epoch 54/120 finished | phase=augmented | lr=0.00044912 | mean_loss=0.172064
+2026-11-29 17:12:53,775 INFO Epoch 55/120 | batch 100/391 | mean_loss=0.149882
+2026-11-29 17:12:55,619 INFO Epoch 55/120 | batch 200/391 | mean_loss=0.156895
+2026-11-29 17:12:57,414 INFO Epoch 55/120 | batch 300/391 | mean_loss=0.159091
+2026-11-29 17:12:59,244 INFO Epoch 55/120 finished | phase=augmented | lr=0.00044021 | mean_loss=0.161010
+2026-11-29 17:13:00,959 INFO Epoch 56/120 | batch 100/391 | mean_loss=0.139336
+2026-11-29 17:13:02,748 INFO Epoch 56/120 | batch 200/391 | mean_loss=0.151698
+2026-11-29 17:13:04,539 INFO Epoch 56/120 | batch 300/391 | mean_loss=0.153274
+2026-11-29 17:13:06,146 INFO Epoch 56/120 finished | phase=augmented | lr=0.00043124 | mean_loss=0.157467
+2026-11-29 17:13:08,013 INFO Epoch 57/120 | batch 100/391 | mean_loss=0.136118
+2026-11-29 17:13:09,643 INFO Epoch 57/120 | batch 200/391 | mean_loss=0.139944
+2026-11-29 17:13:11,258 INFO Epoch 57/120 | batch 300/391 | mean_loss=0.148722
+2026-11-29 17:13:12,807 INFO Epoch 57/120 finished | phase=augmented | lr=0.00042223 | mean_loss=0.150839
+2026-11-29 17:13:16,570 INFO Epoch 58/120 | batch 100/391 | mean_loss=0.134176
+2026-11-29 17:13:18,295 INFO Epoch 58/120 | batch 200/391 | mean_loss=0.134427
+2026-11-29 17:13:20,021 INFO Epoch 58/120 | batch 300/391 | mean_loss=0.137506
+2026-11-29 17:13:21,587 INFO Epoch 58/120 finished | phase=augmented | lr=0.00041317 | mean_loss=0.141542
+2026-11-29 17:13:23,326 INFO Epoch 59/120 | batch 100/391 | mean_loss=0.116743
+2026-11-29 17:13:25,146 INFO Epoch 59/120 | batch 200/391 | mean_loss=0.120240
+2026-11-29 17:13:26,710 INFO Epoch 59/120 | batch 300/391 | mean_loss=0.125562
+2026-11-29 17:13:28,191 INFO Epoch 59/120 finished | phase=augmented | lr=0.00040408 | mean_loss=0.132723
+2026-11-29 17:13:29,926 INFO Epoch 60/120 | batch 100/391 | mean_loss=0.125733
+2026-11-29 17:13:31,639 INFO Epoch 60/120 | batch 200/391 | mean_loss=0.124634
+2026-11-29 17:13:33,216 INFO Epoch 60/120 | batch 300/391 | mean_loss=0.128808
+2026-11-29 17:13:34,658 INFO Epoch 60/120 finished | phase=augmented | lr=0.00039496 | mean_loss=0.131588
+2026-11-29 17:13:36,293 INFO Epoch 61/120 | batch 100/391 | mean_loss=0.117676
+2026-11-29 17:13:37,920 INFO Epoch 61/120 | batch 200/391 | mean_loss=0.115899
+2026-11-29 17:13:39,606 INFO Epoch 61/120 | batch 300/391 | mean_loss=0.120270
+2026-11-29 17:13:41,008 INFO Epoch 61/120 finished | phase=augmented | lr=0.00038582 | mean_loss=0.123551
+2026-11-29 17:13:42,898 INFO Epoch 62/120 | batch 100/391 | mean_loss=0.102808
+2026-11-29 17:13:44,625 INFO Epoch 62/120 | batch 200/391 | mean_loss=0.106383
+2026-11-29 17:13:46,350 INFO Epoch 62/120 | batch 300/391 | mean_loss=0.110787
+2026-11-29 17:13:47,892 INFO Epoch 62/120 finished | phase=augmented | lr=0.00037666 | mean_loss=0.115983
+2026-11-29 17:13:51,979 INFO Epoch 63/120 | batch 100/391 | mean_loss=0.097016
+2026-11-29 17:13:53,731 INFO Epoch 63/120 | batch 200/391 | mean_loss=0.106723
+2026-11-29 17:13:55,456 INFO Epoch 63/120 | batch 300/391 | mean_loss=0.110871
+2026-11-29 17:13:57,008 INFO Epoch 63/120 finished | phase=augmented | lr=0.00036750 | mean_loss=0.112540
+2026-11-29 17:13:58,763 INFO Epoch 64/120 | batch 100/391 | mean_loss=0.093123
+2026-11-29 17:14:00,403 INFO Epoch 64/120 | batch 200/391 | mean_loss=0.097655
+2026-11-29 17:14:02,010 INFO Epoch 64/120 | batch 300/391 | mean_loss=0.104392
+2026-11-29 17:14:03,455 INFO Epoch 64/120 finished | phase=augmented | lr=0.00035834 | mean_loss=0.108502
+2026-11-29 17:14:05,091 INFO Epoch 65/120 | batch 100/391 | mean_loss=0.089733
+2026-11-29 17:14:06,670 INFO Epoch 65/120 | batch 200/391 | mean_loss=0.093522
+2026-11-29 17:14:08,336 INFO Epoch 65/120 | batch 300/391 | mean_loss=0.094008
+2026-11-29 17:14:09,804 INFO Epoch 65/120 finished | phase=augmented | lr=0.00034918 | mean_loss=0.098705
+2026-11-29 17:14:11,538 INFO Epoch 66/120 | batch 100/391 | mean_loss=0.091062
+2026-11-29 17:14:13,214 INFO Epoch 66/120 | batch 200/391 | mean_loss=0.091925
+2026-11-29 17:14:15,050 INFO Epoch 66/120 | batch 300/391 | mean_loss=0.092649
+2026-11-29 17:14:16,639 INFO Epoch 66/120 finished | phase=augmented | lr=0.00034004 | mean_loss=0.094125
+2026-11-29 17:14:18,390 INFO Epoch 67/120 | batch 100/391 | mean_loss=0.089555
+2026-11-29 17:14:20,034 INFO Epoch 67/120 | batch 200/391 | mean_loss=0.090633
+2026-11-29 17:14:21,875 INFO Epoch 67/120 | batch 300/391 | mean_loss=0.090291
+2026-11-29 17:14:25,819 INFO Epoch 67/120 finished | phase=augmented | lr=0.00033092 | mean_loss=0.093330
+2026-11-29 17:14:27,797 INFO Epoch 68/120 | batch 100/391 | mean_loss=0.081180
+2026-11-29 17:14:29,658 INFO Epoch 68/120 | batch 200/391 | mean_loss=0.085567
+2026-11-29 17:14:31,802 INFO Epoch 68/120 | batch 300/391 | mean_loss=0.088065
+2026-11-29 17:14:33,640 INFO Epoch 68/120 finished | phase=augmented | lr=0.00032183 | mean_loss=0.089305
+2026-11-29 17:14:35,331 INFO Epoch 69/120 | batch 100/391 | mean_loss=0.086331
+2026-11-29 17:14:37,073 INFO Epoch 69/120 | batch 200/391 | mean_loss=0.085916
+2026-11-29 17:14:38,859 INFO Epoch 69/120 | batch 300/391 | mean_loss=0.083955
+2026-11-29 17:14:40,367 INFO Epoch 69/120 finished | phase=augmented | lr=0.00031277 | mean_loss=0.084154
+2026-11-29 17:14:42,038 INFO Epoch 70/120 | batch 100/391 | mean_loss=0.071319
+2026-11-29 17:14:43,603 INFO Epoch 70/120 | batch 200/391 | mean_loss=0.073937
+2026-11-29 17:14:45,165 INFO Epoch 70/120 | batch 300/391 | mean_loss=0.073373
+2026-11-29 17:14:46,765 INFO Epoch 70/120 finished | phase=augmented | lr=0.00030376 | mean_loss=0.076322
+2026-11-29 17:14:48,394 INFO Epoch 71/120 | batch 100/391 | mean_loss=0.071372
+2026-11-29 17:14:50,132 INFO Epoch 71/120 | batch 200/391 | mean_loss=0.073087
+2026-11-29 17:14:52,155 INFO Epoch 71/120 | batch 300/391 | mean_loss=0.073578
+2026-11-29 17:14:53,652 INFO Epoch 71/120 finished | phase=augmented | lr=0.00029479 | mean_loss=0.074443
+2026-11-29 17:14:55,522 INFO Epoch 72/120 | batch 100/391 | mean_loss=0.062888
+2026-11-29 17:14:57,300 INFO Epoch 72/120 | batch 200/391 | mean_loss=0.066811
+2026-11-29 17:15:01,203 INFO Epoch 72/120 | batch 300/391 | mean_loss=0.068655
+2026-11-29 17:15:02,952 INFO Epoch 72/120 finished | phase=augmented | lr=0.00028588 | mean_loss=0.070419
+2026-11-29 17:15:05,032 INFO Epoch 73/120 | batch 100/391 | mean_loss=0.062649
+2026-11-29 17:15:06,877 INFO Epoch 73/120 | batch 200/391 | mean_loss=0.063077
+2026-11-29 17:15:09,007 INFO Epoch 73/120 | batch 300/391 | mean_loss=0.063701
+2026-11-29 17:15:10,710 INFO Epoch 73/120 finished | phase=augmented | lr=0.00027703 | mean_loss=0.063762
+2026-11-29 17:15:12,800 INFO Epoch 74/120 | batch 100/391 | mean_loss=0.056001
+2026-11-29 17:15:14,780 INFO Epoch 74/120 | batch 200/391 | mean_loss=0.059614
+2026-11-29 17:15:16,748 INFO Epoch 74/120 | batch 300/391 | mean_loss=0.060354
+2026-11-29 17:15:18,471 INFO Epoch 74/120 finished | phase=augmented | lr=0.00026824 | mean_loss=0.061211
+2026-11-29 17:15:20,150 INFO Epoch 75/120 | batch 100/391 | mean_loss=0.058514
+2026-11-29 17:15:21,694 INFO Epoch 75/120 | batch 200/391 | mean_loss=0.058387
+2026-11-29 17:15:23,214 INFO Epoch 75/120 | batch 300/391 | mean_loss=0.059322
+2026-11-29 17:15:24,688 INFO Epoch 75/120 finished | phase=augmented | lr=0.00025954 | mean_loss=0.059676
+2026-11-29 17:15:26,394 INFO Epoch 76/120 | batch 100/391 | mean_loss=0.059058
+2026-11-29 17:15:28,214 INFO Epoch 76/120 | batch 200/391 | mean_loss=0.056116
+2026-11-29 17:15:29,830 INFO Epoch 76/120 | batch 300/391 | mean_loss=0.054979
+2026-11-29 17:15:31,697 INFO Epoch 76/120 finished | phase=augmented | lr=0.00025091 | mean_loss=0.055647
+2026-11-29 17:15:35,688 INFO Epoch 77/120 | batch 100/391 | mean_loss=0.046717
+2026-11-29 17:15:37,420 INFO Epoch 77/120 | batch 200/391 | mean_loss=0.049810
+2026-11-29 17:15:39,221 INFO Epoch 77/120 | batch 300/391 | mean_loss=0.053126
+2026-11-29 17:15:40,759 INFO Epoch 77/120 finished | phase=augmented | lr=0.00024238 | mean_loss=0.054598
+2026-11-29 17:15:42,525 INFO Epoch 78/120 | batch 100/391 | mean_loss=0.048860
+2026-11-29 17:15:44,091 INFO Epoch 78/120 | batch 200/391 | mean_loss=0.046517
+2026-11-29 17:15:45,687 INFO Epoch 78/120 | batch 300/391 | mean_loss=0.046165
+2026-11-29 17:15:47,212 INFO Epoch 78/120 finished | phase=augmented | lr=0.00023394 | mean_loss=0.048210
+2026-11-29 17:15:48,863 INFO Epoch 79/120 | batch 100/391 | mean_loss=0.042115
+2026-11-29 17:15:50,518 INFO Epoch 79/120 | batch 200/391 | mean_loss=0.045116
+2026-11-29 17:15:52,134 INFO Epoch 79/120 | batch 300/391 | mean_loss=0.044144
+2026-11-29 17:15:53,545 INFO Epoch 79/120 finished | phase=augmented | lr=0.00022560 | mean_loss=0.045872
+2026-11-29 17:15:55,259 INFO Epoch 80/120 | batch 100/391 | mean_loss=0.043924
+2026-11-29 17:15:57,273 INFO Epoch 80/120 | batch 200/391 | mean_loss=0.042758
+2026-11-29 17:15:59,443 INFO Epoch 80/120 | batch 300/391 | mean_loss=0.043540
+2026-11-29 17:16:01,318 INFO Epoch 80/120 finished | phase=augmented | lr=0.00021737 | mean_loss=0.043807
+2026-11-29 17:16:03,490 INFO Epoch 81/120 | batch 100/391 | mean_loss=0.045651
+2026-11-29 17:16:05,533 INFO Epoch 81/120 | batch 200/391 | mean_loss=0.044279
+2026-11-29 17:16:09,329 INFO Epoch 81/120 | batch 300/391 | mean_loss=0.044988
+2026-11-29 17:16:10,862 INFO Epoch 81/120 finished | phase=augmented | lr=0.00020925 | mean_loss=0.044899
+2026-11-29 17:16:12,538 INFO Epoch 82/120 | batch 100/391 | mean_loss=0.040629
+2026-11-29 17:16:14,206 INFO Epoch 82/120 | batch 200/391 | mean_loss=0.042010
+2026-11-29 17:16:15,930 INFO Epoch 82/120 | batch 300/391 | mean_loss=0.040362
+2026-11-29 17:16:17,401 INFO Epoch 82/120 finished | phase=augmented | lr=0.00020125 | mean_loss=0.041402
+2026-11-29 17:16:19,030 INFO Epoch 83/120 | batch 100/391 | mean_loss=0.039456
+2026-11-29 17:16:20,598 INFO Epoch 83/120 | batch 200/391 | mean_loss=0.036039
+2026-11-29 17:16:22,220 INFO Epoch 83/120 | batch 300/391 | mean_loss=0.037261
+2026-11-29 17:16:23,659 INFO Epoch 83/120 finished | phase=augmented | lr=0.00019338 | mean_loss=0.038416
+2026-11-29 17:16:25,382 INFO Epoch 84/120 | batch 100/391 | mean_loss=0.032523
+2026-11-29 17:16:27,233 INFO Epoch 84/120 | batch 200/391 | mean_loss=0.034798
+2026-11-29 17:16:28,776 INFO Epoch 84/120 | batch 300/391 | mean_loss=0.036113
+2026-11-29 17:16:30,358 INFO Epoch 84/120 finished | phase=augmented | lr=0.00018564 | mean_loss=0.036252
+2026-11-29 17:16:31,975 INFO Epoch 85/120 | batch 100/391 | mean_loss=0.032910
+2026-11-29 17:16:33,675 INFO Epoch 85/120 | batch 200/391 | mean_loss=0.033448
+2026-11-29 17:16:35,429 INFO Epoch 85/120 | batch 300/391 | mean_loss=0.033488
+2026-11-29 17:16:36,953 INFO Epoch 85/120 finished | phase=augmented | lr=0.00017804 | mean_loss=0.034540
+2026-11-29 17:16:38,754 INFO Epoch 86/120 | batch 100/391 | mean_loss=0.028660
+2026-11-29 17:16:40,385 INFO Epoch 86/120 | batch 200/391 | mean_loss=0.030544
+2026-11-29 17:16:44,526 INFO Epoch 86/120 | batch 300/391 | mean_loss=0.029743
+2026-11-29 17:16:46,252 INFO Epoch 86/120 finished | phase=augmented | lr=0.00017058 | mean_loss=0.030867
+2026-11-29 17:16:48,052 INFO Epoch 87/120 | batch 100/391 | mean_loss=0.032635
+2026-11-29 17:16:49,865 INFO Epoch 87/120 | batch 200/391 | mean_loss=0.030978
+2026-11-29 17:16:51,732 INFO Epoch 87/120 | batch 300/391 | mean_loss=0.031101
+2026-11-29 17:16:53,233 INFO Epoch 87/120 finished | phase=augmented | lr=0.00016327 | mean_loss=0.030460
+2026-11-29 17:16:54,902 INFO Epoch 88/120 | batch 100/391 | mean_loss=0.027078
+2026-11-29 17:16:56,608 INFO Epoch 88/120 | batch 200/391 | mean_loss=0.027439
+2026-11-29 17:16:58,308 INFO Epoch 88/120 | batch 300/391 | mean_loss=0.026213
+2026-11-29 17:16:59,911 INFO Epoch 88/120 finished | phase=augmented | lr=0.00015612 | mean_loss=0.025641
+2026-11-29 17:17:01,702 INFO Epoch 89/120 | batch 100/391 | mean_loss=0.022164
+2026-11-29 17:17:03,388 INFO Epoch 89/120 | batch 200/391 | mean_loss=0.023889
+2026-11-29 17:17:05,241 INFO Epoch 89/120 | batch 300/391 | mean_loss=0.024996
+2026-11-29 17:17:07,066 INFO Epoch 89/120 finished | phase=augmented | lr=0.00014913 | mean_loss=0.025463
+2026-11-29 17:17:08,908 INFO Epoch 90/120 | batch 100/391 | mean_loss=0.022235
+2026-11-29 17:17:10,738 INFO Epoch 90/120 | batch 200/391 | mean_loss=0.022863
+2026-11-29 17:17:12,428 INFO Epoch 90/120 | batch 300/391 | mean_loss=0.023039
+2026-11-29 17:17:14,024 INFO Epoch 90/120 finished | phase=augmented | lr=0.00014230 | mean_loss=0.022753
+2026-11-29 17:17:15,753 INFO Epoch 91/120 | batch 100/391 | mean_loss=0.022102
+2026-11-29 17:17:19,435 INFO Epoch 91/120 | batch 200/391 | mean_loss=0.021360
+2026-11-29 17:17:21,209 INFO Epoch 91/120 | batch 300/391 | mean_loss=0.023200
+2026-11-29 17:17:22,947 INFO Epoch 91/120 finished | phase=augmented | lr=0.00013565 | mean_loss=0.024983
+2026-11-29 17:17:24,747 INFO Epoch 92/120 | batch 100/391 | mean_loss=0.022387
+2026-11-29 17:17:26,350 INFO Epoch 92/120 | batch 200/391 | mean_loss=0.021320
+2026-11-29 17:17:28,020 INFO Epoch 92/120 | batch 300/391 | mean_loss=0.020697
+2026-11-29 17:17:29,589 INFO Epoch 92/120 finished | phase=augmented | lr=0.00012917 | mean_loss=0.020755
+2026-11-29 17:17:31,296 INFO Epoch 93/120 | batch 100/391 | mean_loss=0.019310
+2026-11-29 17:17:33,019 INFO Epoch 93/120 | batch 200/391 | mean_loss=0.019163
+2026-11-29 17:17:34,746 INFO Epoch 93/120 | batch 300/391 | mean_loss=0.019027
+2026-11-29 17:17:36,309 INFO Epoch 93/120 finished | phase=augmented | lr=0.00012287 | mean_loss=0.019549
+2026-11-29 17:17:38,041 INFO Epoch 94/120 | batch 100/391 | mean_loss=0.019110
+2026-11-29 17:17:39,712 INFO Epoch 94/120 | batch 200/391 | mean_loss=0.020385
+2026-11-29 17:17:41,534 INFO Epoch 94/120 | batch 300/391 | mean_loss=0.019900
+2026-11-29 17:17:43,121 INFO Epoch 94/120 finished | phase=augmented | lr=0.00011676 | mean_loss=0.020482
+2026-11-29 17:17:44,968 INFO Epoch 95/120 | batch 100/391 | mean_loss=0.018341
+2026-11-29 17:17:46,838 INFO Epoch 95/120 | batch 200/391 | mean_loss=0.018222
+2026-11-29 17:17:48,660 INFO Epoch 95/120 | batch 300/391 | mean_loss=0.018084
+2026-11-29 17:17:52,644 INFO Epoch 95/120 finished | phase=augmented | lr=0.00011084 | mean_loss=0.018524
+2026-11-29 17:17:54,519 INFO Epoch 96/120 | batch 100/391 | mean_loss=0.016063
+2026-11-29 17:17:56,574 INFO Epoch 96/120 | batch 200/391 | mean_loss=0.015679
+2026-11-29 17:17:58,336 INFO Epoch 96/120 | batch 300/391 | mean_loss=0.016326
+2026-11-29 17:17:59,850 INFO Epoch 96/120 finished | phase=augmented | lr=0.00010511 | mean_loss=0.016596
+2026-11-29 17:18:01,665 INFO Epoch 97/120 | batch 100/391 | mean_loss=0.012791
+2026-11-29 17:18:03,321 INFO Epoch 97/120 | batch 200/391 | mean_loss=0.014395
+2026-11-29 17:18:04,988 INFO Epoch 97/120 | batch 300/391 | mean_loss=0.014617
+2026-11-29 17:18:06,527 INFO Epoch 97/120 finished | phase=augmented | lr=0.00009958 | mean_loss=0.015053
+2026-11-29 17:18:08,181 INFO Epoch 98/120 | batch 100/391 | mean_loss=0.013619
+2026-11-29 17:18:09,734 INFO Epoch 98/120 | batch 200/391 | mean_loss=0.014728
+2026-11-29 17:18:11,512 INFO Epoch 98/120 | batch 300/391 | mean_loss=0.014521
+2026-11-29 17:18:13,209 INFO Epoch 98/120 finished | phase=augmented | lr=0.00009426 | mean_loss=0.014804
+2026-11-29 17:18:15,016 INFO Epoch 99/120 | batch 100/391 | mean_loss=0.012947
+2026-11-29 17:18:16,648 INFO Epoch 99/120 | batch 200/391 | mean_loss=0.012887
+2026-11-29 17:18:18,367 INFO Epoch 99/120 | batch 300/391 | mean_loss=0.013981
+2026-11-29 17:18:20,160 INFO Epoch 99/120 finished | phase=augmented | lr=0.00008914 | mean_loss=0.013791
+2026-11-29 17:18:22,287 INFO Epoch 100/120 | batch 100/391 | mean_loss=0.013259
+2026-11-29 17:18:24,143 INFO Epoch 100/120 | batch 200/391 | mean_loss=0.013013
+2026-11-29 17:18:28,040 INFO Epoch 100/120 | batch 300/391 | mean_loss=0.013151
+2026-11-29 17:18:29,636 INFO Epoch 100/120 finished | phase=augmented | lr=0.00008424 | mean_loss=0.012906
+2026-11-29 17:18:31,403 INFO Epoch 101/120 | batch 100/391 | mean_loss=0.005178
+2026-11-29 17:18:33,356 INFO Epoch 101/120 | batch 200/391 | mean_loss=0.006072
+2026-11-29 17:18:35,416 INFO Epoch 101/120 | batch 300/391 | mean_loss=0.005849
+2026-11-29 17:18:36,823 INFO Epoch 101/120 finished | phase=clean | lr=0.00007955 | mean_loss=0.005555
+2026-11-29 17:18:38,531 INFO Epoch 102/120 | batch 100/391 | mean_loss=0.001110
+2026-11-29 17:18:40,107 INFO Epoch 102/120 | batch 200/391 | mean_loss=0.001022
+2026-11-29 17:18:41,711 INFO Epoch 102/120 | batch 300/391 | mean_loss=0.000973
+2026-11-29 17:18:43,111 INFO Epoch 102/120 finished | phase=clean | lr=0.00007507 | mean_loss=0.000933
+2026-11-29 17:18:44,714 INFO Epoch 103/120 | batch 100/391 | mean_loss=0.000538
+2026-11-29 17:18:46,286 INFO Epoch 103/120 | batch 200/391 | mean_loss=0.000524
+2026-11-29 17:18:47,816 INFO Epoch 103/120 | batch 300/391 | mean_loss=0.000535
+2026-11-29 17:18:49,207 INFO Epoch 103/120 finished | phase=clean | lr=0.00007083 | mean_loss=0.000521
+2026-11-29 17:18:50,864 INFO Epoch 104/120 | batch 100/391 | mean_loss=0.000397
+2026-11-29 17:18:52,536 INFO Epoch 104/120 | batch 200/391 | mean_loss=0.000405
+2026-11-29 17:18:54,217 INFO Epoch 104/120 | batch 300/391 | mean_loss=0.000420
+2026-11-29 17:18:55,745 INFO Epoch 104/120 finished | phase=clean | lr=0.00006680 | mean_loss=0.000413
+2026-11-29 17:18:57,408 INFO Epoch 105/120 | batch 100/391 | mean_loss=0.000355
+2026-11-29 17:19:01,260 INFO Epoch 105/120 | batch 200/391 | mean_loss=0.000347
+2026-11-29 17:19:03,062 INFO Epoch 105/120 | batch 300/391 | mean_loss=0.000341
+2026-11-29 17:19:04,798 INFO Epoch 105/120 finished | phase=clean | lr=0.00006301 | mean_loss=0.000343
+2026-11-29 17:19:06,461 INFO Epoch 106/120 | batch 100/391 | mean_loss=0.000292
+2026-11-29 17:19:08,111 INFO Epoch 106/120 | batch 200/391 | mean_loss=0.000299
+2026-11-29 17:19:09,674 INFO Epoch 106/120 | batch 300/391 | mean_loss=0.000293
+2026-11-29 17:19:11,183 INFO Epoch 106/120 finished | phase=clean | lr=0.00005944 | mean_loss=0.000292
+2026-11-29 17:19:12,726 INFO Epoch 107/120 | batch 100/391 | mean_loss=0.000244
+2026-11-29 17:19:14,268 INFO Epoch 107/120 | batch 200/391 | mean_loss=0.000250
+2026-11-29 17:19:15,824 INFO Epoch 107/120 | batch 300/391 | mean_loss=0.000245
+2026-11-29 17:19:17,217 INFO Epoch 107/120 finished | phase=clean | lr=0.00005611 | mean_loss=0.000250
+2026-11-29 17:19:18,808 INFO Epoch 108/120 | batch 100/391 | mean_loss=0.000227
+2026-11-29 17:19:20,352 INFO Epoch 108/120 | batch 200/391 | mean_loss=0.000218
+2026-11-29 17:19:21,910 INFO Epoch 108/120 | batch 300/391 | mean_loss=0.000217
+2026-11-29 17:19:23,424 INFO Epoch 108/120 finished | phase=clean | lr=0.00005302 | mean_loss=0.000217
+2026-11-29 17:19:25,148 INFO Epoch 109/120 | batch 100/391 | mean_loss=0.000191
+2026-11-29 17:19:26,909 INFO Epoch 109/120 | batch 200/391 | mean_loss=0.000191
+2026-11-29 17:19:28,767 INFO Epoch 109/120 | batch 300/391 | mean_loss=0.000189
+2026-11-29 17:19:30,463 INFO Epoch 109/120 finished | phase=clean | lr=0.00005016 | mean_loss=0.000189
+2026-11-29 17:19:32,318 INFO Epoch 110/120 | batch 100/391 | mean_loss=0.000161
+2026-11-29 17:19:36,564 INFO Epoch 110/120 | batch 200/391 | mean_loss=0.000168
+2026-11-29 17:19:38,474 INFO Epoch 110/120 | batch 300/391 | mean_loss=0.000164
+2026-11-29 17:19:40,193 INFO Epoch 110/120 finished | phase=clean | lr=0.00004755 | mean_loss=0.000165
+2026-11-29 17:19:41,923 INFO Epoch 111/120 | batch 100/391 | mean_loss=0.000148
+2026-11-29 17:19:43,706 INFO Epoch 111/120 | batch 200/391 | mean_loss=0.000144
+2026-11-29 17:19:45,500 INFO Epoch 111/120 | batch 300/391 | mean_loss=0.000145
+2026-11-29 17:19:47,032 INFO Epoch 111/120 finished | phase=clean | lr=0.00004517 | mean_loss=0.000144
+2026-11-29 17:19:48,827 INFO Epoch 112/120 | batch 100/391 | mean_loss=0.000119
+2026-11-29 17:19:50,619 INFO Epoch 112/120 | batch 200/391 | mean_loss=0.000126
+2026-11-29 17:19:52,293 INFO Epoch 112/120 | batch 300/391 | mean_loss=0.000125
+2026-11-29 17:19:53,807 INFO Epoch 112/120 finished | phase=clean | lr=0.00004305 | mean_loss=0.000126
+2026-11-29 17:19:55,506 INFO Epoch 113/120 | batch 100/391 | mean_loss=0.000111
+2026-11-29 17:19:57,060 INFO Epoch 113/120 | batch 200/391 | mean_loss=0.000108
+2026-11-29 17:19:58,635 INFO Epoch 113/120 | batch 300/391 | mean_loss=0.000109
+2026-11-29 17:20:00,151 INFO Epoch 113/120 finished | phase=clean | lr=0.00004117 | mean_loss=0.000110
+2026-11-29 17:20:01,996 INFO Epoch 114/120 | batch 100/391 | mean_loss=0.000099
+2026-11-29 17:20:03,686 INFO Epoch 114/120 | batch 200/391 | mean_loss=0.000097
+2026-11-29 17:20:05,334 INFO Epoch 114/120 | batch 300/391 | mean_loss=0.000097
+2026-11-29 17:20:06,837 INFO Epoch 114/120 finished | phase=clean | lr=0.00003953 | mean_loss=0.000096
+2026-11-29 17:20:10,623 INFO Epoch 115/120 | batch 100/391 | mean_loss=0.000083
+2026-11-29 17:20:12,281 INFO Epoch 115/120 | batch 200/391 | mean_loss=0.000085
+2026-11-29 17:20:13,983 INFO Epoch 115/120 | batch 300/391 | mean_loss=0.000086
+2026-11-29 17:20:15,510 INFO Epoch 115/120 finished | phase=clean | lr=0.00003815 | mean_loss=0.000084
+2026-11-29 17:20:17,189 INFO Epoch 116/120 | batch 100/391 | mean_loss=0.000075
+2026-11-29 17:20:18,872 INFO Epoch 116/120 | batch 200/391 | mean_loss=0.000074
+2026-11-29 17:20:20,586 INFO Epoch 116/120 | batch 300/391 | mean_loss=0.000073
+2026-11-29 17:20:22,125 INFO Epoch 116/120 finished | phase=clean | lr=0.00003702 | mean_loss=0.000073
+2026-11-29 17:20:23,853 INFO Epoch 117/120 | batch 100/391 | mean_loss=0.000066
+2026-11-29 17:20:25,475 INFO Epoch 117/120 | batch 200/391 | mean_loss=0.000065
+2026-11-29 17:20:27,192 INFO Epoch 117/120 | batch 300/391 | mean_loss=0.000064
+2026-11-29 17:20:28,847 INFO Epoch 117/120 finished | phase=clean | lr=0.00003614 | mean_loss=0.000063
+2026-11-29 17:20:30,606 INFO Epoch 118/120 | batch 100/391 | mean_loss=0.000056
+2026-11-29 17:20:32,240 INFO Epoch 118/120 | batch 200/391 | mean_loss=0.000054
+2026-11-29 17:20:33,835 INFO Epoch 118/120 | batch 300/391 | mean_loss=0.000055
+2026-11-29 17:20:35,320 INFO Epoch 118/120 finished | phase=clean | lr=0.00003550 | mean_loss=0.000054
+2026-11-29 17:20:37,043 INFO Epoch 119/120 | batch 100/391 | mean_loss=0.000045
+2026-11-29 17:20:38,662 INFO Epoch 119/120 | batch 200/391 | mean_loss=0.000045
+2026-11-29 17:20:40,366 INFO Epoch 119/120 | batch 300/391 | mean_loss=0.000047
+2026-11-29 17:20:41,810 INFO Epoch 119/120 finished | phase=clean | lr=0.00003513 | mean_loss=0.000047
+2026-11-29 17:20:45,087 INFO Epoch 120/120 | batch 100/391 | mean_loss=0.000041
+2026-11-29 17:20:46,669 INFO Epoch 120/120 | batch 200/391 | mean_loss=0.000040
+2026-11-29 17:20:48,423 INFO Epoch 120/120 | batch 300/391 | mean_loss=0.000040
+2026-11-29 17:20:49,910 INFO Epoch 120/120 finished | phase=clean | lr=0.00003500 | mean_loss=0.000040
+2026-11-29 17:20:49,935 INFO Evaluating the full CIFAR-10 training set without augmentation
+2026-11-29 17:20:52,694 INFO Accuracy for class airplane: 100.00% (5000/5000)
+2026-11-29 17:20:52,694 INFO Accuracy for class automobile: 100.00% (5000/5000)
+2026-11-29 17:20:52,694 INFO Accuracy for class bird: 100.00% (5000/5000)
+2026-11-29 17:20:52,694 INFO Accuracy for class cat: 100.00% (5000/5000)
+2026-11-29 17:20:52,694 INFO Accuracy for class deer: 100.00% (5000/5000)
+2026-11-29 17:20:52,694 INFO Accuracy for class dog: 100.00% (5000/5000)
+2026-11-29 17:20:52,694 INFO Accuracy for class frog: 100.00% (5000/5000)
+2026-11-29 17:20:52,694 INFO Accuracy for class horse: 100.00% (5000/5000)
+2026-11-29 17:20:52,694 INFO Accuracy for class ship: 100.00% (5000/5000)
+2026-11-29 17:20:52,694 INFO Accuracy for class truck: 100.00% (5000/5000)
+2026-11-29 17:20:52,694 INFO Accuracy on 50000 images: 100.00% (50000/50000)
+2026-11-29 17:20:52,739 INFO Checkpoint saved | path=/home/lbw/Learning/DL/30MLP-CIFAR/results/vit/net.pt | training_seconds=827.64
+2026-11-29 17:20:52,739 INFO Training accuracy gate | accuracy=100.0000% | required > 90% | passed=True
