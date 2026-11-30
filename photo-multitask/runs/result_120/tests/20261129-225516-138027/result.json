@@ -1,0 +1,133 @@
+{
+  "run": "longer_120",
+  "selected_epoch": 56,
+  "manifest_sha256": "eec357b720d08015701b83bae96ed23cf3565ec85d4041d64d7cf418a33fafe4",
+  "class_order": [
+    "hands_down",
+    "one_hand_up",
+    "both_hands_up"
+  ],
+  "test": {
+    "loss": 0.042613319059213,
+    "accuracy": 1.0,
+    "mae_cm": 3.979354667663574,
+    "rmse_cm": 5.000812569106551,
+    "macro_f1": 1.0,
+    "confusion_matrix": [
+      [
+        20,
+        0,
+        0
+      ],
+      [
+        0,
+        20,
+        0
+      ],
+      [
+        0,
+        0,
+        20
+      ]
+    ],
+    "samples": 60
+  },
+  "distance_groups": {
+    "seen": {
+      "samples": 36,
+      "distances_cm": [
+        50.0,
+        110.0,
+        170.0
+      ],
+      "mae_cm": 4.326262368096246
+    },
+    "unseen": {
+      "samples": 24,
+      "distances_cm": [
+        65.0,
+        155.0
+      ],
+      "mae_cm": 3.458993117014567
+    }
+  },
+  "examples": [
+    {
+      "path": "photos/test_01/hands_down/110/01.jpg",
+      "true_class": 0,
+      "predicted_class": 0,
+      "target_cm": 110.0,
+      "predicted_cm": 106.98401641845703,
+      "absolute_error_cm": 3.0159835815429688,
+      "selection_reasons": [
+        "Seen distance"
+      ]
+    },
+    {
+      "path": "photos/test_01/hands_down/155/01.jpg",
+      "true_class": 0,
+      "predicted_class": 0,
+      "target_cm": 155.0,
+      "predicted_cm": 157.54315185546875,
+      "absolute_error_cm": 2.54315185546875,
+      "selection_reasons": [
+        "New distance"
+      ]
+    },
+    {
+      "path": "photos/test_01/one_hand_up/110/01.jpg",
+      "true_class": 1,
+      "predicted_class": 1,
+      "target_cm": 110.0,
+      "predicted_cm": 100.0243911743164,
+      "absolute_error_cm": 9.975608825683594,
+      "selection_reasons": [
+        "Seen distance"
+      ]
+    },
+    {
+      "path": "photos/test_01/one_hand_up/155/01.jpg",
+      "true_class": 1,
+      "predicted_class": 1,
+      "target_cm": 155.0,
+      "predicted_cm": 154.1834716796875,
+      "absolute_error_cm": 0.8165283203125,
+      "selection_reasons": [
+        "New distance"
+      ]
+    },
+    {
+      "path": "photos/test_01/both_hands_up/110/01.jpg",
+      "true_class": 2,
+      "predicted_class": 2,
+      "target_cm": 110.0,
+      "predicted_cm": 112.21630859375,
+      "absolute_error_cm": 2.21630859375,
+      "selection_reasons": [
+        "Seen distance"
+      ]
+    },
+    {
+      "path": "photos/test_01/both_hands_up/155/01.jpg",
+      "true_class": 2,
+      "predicted_class": 2,
+      "target_cm": 155.0,
+      "predicted_cm": 150.56353759765625,
+      "absolute_error_cm": 4.43646240234375,
+      "selection_reasons": [
+        "New distance"
+      ]
+    },
+    {
+      "path": "photos/test_01/one_hand_up/110/03.jpg",
+      "true_class": 1,
+      "predicted_class": 1,
+      "target_cm": 110.0,
+      "predicted_cm": 97.41810607910156,
+      "absolute_error_cm": 12.581893920898438,
+      "selection_reasons": [
+        "Largest distance error"
+      ]
+    }
+  ]
+}

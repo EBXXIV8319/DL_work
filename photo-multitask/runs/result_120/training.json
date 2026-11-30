@@ -1,0 +1,22 @@
+{
+  "manifest_sha256": "eec357b720d08015701b83bae96ed23cf3565ec85d4041d64d7cf418a33fafe4",
+  "classes": [
+    "hands_down",
+    "one_hand_up",
+    "both_hands_up"
+  ],
+  "epochs": 120,
+  "batch_size": 16,
+  "seed": 42,
+  "optimizer": "AdamW",
+  "learning_rate": 0.001,
+  "weight_decay": 0.0001,
+  "loss": "CrossEntropy + SmoothL1(beta=0.1)",
+  "target": "(distance_cm - 50) / 120",
+  "train_samples": 240,
+  "val_samples": 60,
+  "device": "cuda:0",
+  "selection": "Minimum validation joint loss; ties use the earliest epoch.",
+  "best_epoch": 56,
+  "best_val_loss": 0.07795758694410324
+}

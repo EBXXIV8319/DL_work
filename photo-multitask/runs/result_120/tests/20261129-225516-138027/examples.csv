@@ -1,0 +1,8 @@
+path,true_class,predicted_class,target_cm,predicted_cm,absolute_error_cm,selection_reasons
+photos/test_01/hands_down/110/01.jpg,0,0,110.0,106.98401641845703,3.0159835815429688,Seen distance
+photos/test_01/hands_down/155/01.jpg,0,0,155.0,157.54315185546875,2.54315185546875,New distance
+photos/test_01/one_hand_up/110/01.jpg,1,1,110.0,100.0243911743164,9.975608825683594,Seen distance
+photos/test_01/one_hand_up/155/01.jpg,1,1,155.0,154.1834716796875,0.8165283203125,New distance
+photos/test_01/both_hands_up/110/01.jpg,2,2,110.0,112.21630859375,2.21630859375,Seen distance
+photos/test_01/both_hands_up/155/01.jpg,2,2,155.0,150.56353759765625,4.43646240234375,New distance
+photos/test_01/one_hand_up/110/03.jpg,1,1,110.0,97.41810607910156,12.581893920898438,Largest distance error
