@@ -27,13 +27,13 @@ python ./train.py --run adam_kaiming_relu && python ./test.py --run adam_kaiming
 | `adam_xavier_relu` | Adam | Xavier uniform（gain 1） | ReLU | 初始化 |
 | `adam_kaiming_gelu` | Adam | Kaiming uniform | GELU | 激活函数 |
 
-各组使用同一个 32 层残差 MLP，隐藏宽度为 128，残差分支缩放系数为 0.1。学习率统一为 `0.001`，偏置初始化为零，损失函数为交叉熵。各组使用种子 42 初始化权重，并用独立的同种子生成器得到相同的批次顺序。用 MNIST 的 60,000 张训练图训练 10 轮，batch size 为 128。优先复用 `../8MLP/data` 中的 MNIST 缓存。
+各组使用同一个 32 层残差 MLP，隐藏宽度为 128，残差分支缩放系数为 0.1。学习率统一为 `0.001`，偏置初始化为零，损失函数为交叉熵。各组使用种子 42 初始化权重，并用独立的同种子生成器得到相同的批次顺序。用 MNIST 的 60,000 张训练图训练 10 轮，batch size 为 128。优先用 `../8MLP/data` 中的 MNIST 缓存。
 
 激活函数对照组将输入投影后及残差块内的 ReLU 换成 GELU，沿用基线的 Kaiming 初始化增益。每组使用最后一轮权重评测。
 
 ## 历史参考
 
-已有的 `30MLP-mnist` 使用同一模型架构、Adam、Kaiming uniform、ReLU 和学习率 0.001，训练集准确率为 **99.68%**，测试集准确率为 **98.07%**。这是原项目的实测数据。
+与 `30MLP-mnist` 使用同一模型架构、Adam、Kaiming uniform、ReLU 和学习率 0.001，训练集准确率为 **99.68%**，测试集准确率为 **98.07%**。
 
 ## 项目结构
 
